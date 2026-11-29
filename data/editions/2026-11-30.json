@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-30",
+  "label": "11月30日（月）号",
+  "coverage": "11月28日〜30日",
+  "minutes": 5,
+  "points": [
+    "Google、AIエージェントのGmail利用に新ルール。開発者から反発",
+    "AWSの年次イベント「re:Invent」が開幕。主役はAIエージェント",
+    "マスク氏「GoogleがSpaceXの計算能力をもっと借りたがっている」",
+    "Apple、画面が割れたiPhone Duoを交換せず修理する方針に"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "Google、AIエージェントのGmail利用に新ルール",
+      "body": "Googleは、AIエージェント（人の代わりに作業するAI）がGmailやカレンダーなどを使うとき、2027年2月からはGoogleが用意した専用の窓口（MCPサーバー）を通すよう求めると決めました。大量に使う開発者向けには、2027年4月から利用料もかかります。社外のアドレスへメールを送る場合は、初期設定で人の承認が必要です。Googleは「データ保護と悪用防止のため」「99％以上の開発者は無料の範囲に収まる」と説明していますが、企業や開発者からは「AIの使い方を締めつけ、Google自身のAIだけが有利になる」との反発が出ていると報じられました。",
+      "why": "40億人超が使うとされるWorkspaceの入り口を誰が管理するか、という問題です。AIが仕事をする時代の「通行料」の先例になる可能性があります。",
+      "src": "DigitalToday（The Information報道を引用）",
+      "url": "https://www.digitaltoday.co.kr/en/view/132105/google-ai-agents-must-use-mcp-to-access-gmail-drawing-backlash-from-companies-and-developers"
+    },
+    {
+      "co": "amazon",
+      "headline": "AWSの年次イベント「re:Invent」がきょう開幕",
+      "body": "Amazonのクラウド事業AWSの最大の年次イベント「re:Invent」が、米ラスベガスで米国時間11月30日から12月4日まで開かれます。セッションは2,200以上、来場者は6万人超の見込みです。目玉はマット・ガーマンCEOの基調講演で、日本時間12月2日未明に行われます。AWSは、AIの土台となる設備やAIエージェントに関する発表を予告しています。自社開発のAI向け半導体「Trainium」の新しい話が出るかにも注目が集まっています。",
+      "why": "AWSはAmazonの利益の柱です。AI競争でMicrosoftやGoogleに追いつけるかを占う、年に一度の大舞台になります。",
+      "src": "eCorpIT",
+      "url": "https://ecorpit.com/aws-reinvent-2026-keynotes-what-to-watch/"
+    },
+    {
+      "co": "google",
+      "headline": "マスク氏「GoogleがSpaceXの計算能力をもっと借りたい」",
+      "body": "イーロン・マスク氏は米国時間の土曜日、X（旧Twitter）への投稿で、GoogleがSpaceXの計算能力（AIを動かすためのコンピューターの力）をさらに借りることに関心を持っていると明かしました。詳しい中身は語っておらず、Google側もすぐにはコメントしていません。両社はすでに複数年のクラウド契約を結んでいるとされます。Googleは7〜9月期に設備投資を前年の2倍以上に増やしており、AI向けの計算能力の確保を急いでいます。",
+      "why": "AIの計算能力は奪い合いの状態です。自前の設備を急いで増やしているGoogleでさえ外から借りる、というのは需要の強さを表しています。",
+      "src": "Reuters（TradingView掲載）",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47900F:0-musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、割れたiPhone Duoを「交換」から「修理」へ",
+      "body": "米MacRumorsによると、Appleは折りたたみ式の「iPhone Duo」で内側の画面が割れた場合、これまでのように本体ごと新品と交換するのではなく、まず修理する方針に切り替えました。Apple Storeや正規の修理店が交換用の部品を注文できるようになり、内側の画面やヒンジ（折り曲げ部分）、バッテリーが交換の対象とみられます。AppleCare+の加入者は、これまでどおり99ドルで交換サービスも選べます。Appleの正式な発表ではなく、利用者の報告などに基づく報道です。",
+      "why": "折りたたみスマホは修理代の高さが心配の種です。修理の仕組みが整えば、買う人の不安が減り、ごみも減らせます。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/"
+    },
+    {
+      "co": "meta",
+      "headline": "カメラ付きメガネへの規制、世界で広がる",
+      "body": "MetaのRay-BanやOakleyのAIメガネのように、カメラ付きのスマートメガネを制限する動きが各国で広がっています。オランダでは監督当局が購入を控えるよう呼びかけ、消費者団体が裁判所に販売停止を求めました。英国では法廷への持ち込みが禁止され、学校や映画館などでも制限が進んでいると報じられています。一方で、調査会社Counterpointによると、2026年1〜6月の出荷台数は前年の3倍以上に増えたとされます。",
+      "why": "Metaは次の主力端末としてAIメガネに力を入れています。売れ行きの伸びと規制の強まりのどちらが勝つかが、今後の成長を左右します。",
+      "src": "Shattered",
+      "url": "https://shattered.io/smart-glasses-privacy-pushback-worldwide-shipments-212-percent-nov-29/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon株、11月は逆行高　AWSの好調が支え",
+      "body": "米Motley Foolによると、Amazonの株価は11月27日時点で月初から約6％上がりました。同じ期間にハイテク株の多いナスダック指数は約5％下がっており、逆の動きになっています。背景には、7〜9月期にクラウド事業AWSの売上が前年より39％増えて460億ドルとなり、ほぼ5年ぶりの高い伸びだったことがあります。ただし、AIへの巨額の投資で、手元に残るお金（フリーキャッシュフロー）はマイナスが続いています。",
+      "why": "AI関連株が全体に売られるなか、Amazonは「実際にAIで稼げている」と見られ始めています。re:Inventでの発表が次の注目点です。",
+      "src": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIエージェントの「入り口」争い",
+    "body": "GoogleはGmailなどへのAIエージェントの出入りを専用窓口に限り、大口利用に料金をかけると決めました。報道によると、Salesforceも外部のエージェントに登録と料金を求め、Amazonは通販サイトでの外部AIによる買い物を締め出しています。AWSも今週のre:Inventでエージェントを前面に出す予定で、AIが働く場所を誰が押さえるかの競争が本格化しています。"
+  },
+  "calendar": [
+    {
+      "when": "12/1（火）",
+      "what": "米サイバーマンデー（米国時間11/30）。ネット通販は151億ドルと予想",
+      "co": "amazon"
+    },
+    {
+      "when": "12/1（火）",
+      "what": "Gemini開発者向け料金の一部が値上げ（米国時間11/30まで旧料金）",
+      "co": "google"
+    },
+    {
+      "when": "12/1（火）〜5（土）",
+      "what": "AWS年次イベント「re:Invent」（米国時間11/30〜12/4、ラスベガス）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/1（火）ごろ",
+      "what": "(RED)のHomePod mini 2とAirPods Max 2などが登場と報道（世界エイズデー）",
+      "co": "apple"
+    },
+    {
+      "when": "12/2（水）未明1時30分",
+      "what": "AWSガーマンCEOの基調講演（米国時間12/1朝）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/2（水）深夜2時",
+      "what": "Apple、(RED)20周年の記念イベント（NYソーホー店、米東部12/1正午）",
+      "co": "apple"
+    },
+    {
+      "when": "12/3（木）未明1時30分",
+      "what": "AWSのデータとAIの基調講演（米国時間12/2朝）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/10（木）",
+      "what": "Microsoft希望退職の回答期限（米国時間12/9）",
+      "co": "microsoft"
+    }
+  ]
+}
