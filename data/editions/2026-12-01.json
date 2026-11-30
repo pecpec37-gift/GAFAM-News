@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "label": "12月1日（火）号",
+  "coverage": "11月30日〜12月1日",
+  "minutes": 5,
+  "points": [
+    "AWS、AIが一緒に作業する文書・表計算・スライドを発表",
+    "Apple、BBCやCNNなど報道機関と組み、Siriの答えを最新に",
+    "Google、検索を「あなた専用のAI係」にする社内計画と報道",
+    "Meta、違法投稿を2クリックで通報できるようにしてEUの罰金回避"
+  ],
+  "items": [
+    {
+      "co": "amazon",
+      "headline": "AWS、AI入りの文書・表計算・スライドを発表",
+      "body": "Amazonのクラウド部門AWSは、ラスベガスで開幕した年次イベント「re:Invent」で、新しい仕事用アプリ「Quick Docs」「Quick Sheets」「Quick Slides」を発表しました。人とAIが同じ書類を同時に編集でき、AIが直した部分は「提案」として表示され、人が採用するか選べます。文書アプリは12月から試験提供を始め、表計算とスライドは2027年1月に続く予定です。料金はまだ公表されていません。",
+      "why": "WordやExcelのMicrosoft、GoogleドキュメントのGoogleが強い分野に、クラウド最大手が本格参入。事務仕事の道具選びが変わるかもしれません。",
+      "src": "N環球（NGlobe News）",
+      "url": "https://nglobenews.com/en/article/aws-quick-ai-docs-sheets-slides-reinvent-2026-11-30"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、報道機関と提携しSiriのAIを強化",
+      "body": "Appleは11月30日、ニュースを出す会社と新たに提携し、AI版のSiriが最新の出来事についてより正確に答えられるようにすると発表しました。AP通信、BBC、CNN、ワシントン・ポスト、ガーディアンなど20社以上が参加し、今後さらに増やす方針です。Siriは9月の大型更新で答えの出どころへのリンクを示すようになっており、そこに各社の記事が使われます。お金の条件は公表されていません。",
+      "why": "AIが記事を勝手に使うことへの批判が強まる中、正式な契約で使う形を選んだ点が注目です。他社のAIにも影響しそうです。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+    },
+    {
+      "co": "google",
+      "headline": "Google検索を「あなた専用のAI係」に　社内計画を報道",
+      "body": "米ビジネス・インサイダーによると、Googleの検索部門トップのリズ・リード氏が10月、社員向けに2027年以降の検索の姿を示す文書を共有しました。利用者の好みや予定、登録しているサービスまでよく知った「個人向けの知識エージェント」に変え、調べるだけでなく、代わりに用事を済ませるところまで目指すといいます。スマホのアプリを中心に据える考えです。Googleはコメントしていません。",
+      "why": "検索がAIの「代行係」になれば、ウェブサイトへの訪問が減る心配があります。広告やニュースの稼ぎ方にも関わる、未確定の重要報道です。",
+      "src": "Search Engine Roundtable（Business Insider報道を紹介）",
+      "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、違法投稿の通報を2クリックに　EUの罰金回避",
+      "body": "EUの欧州委員会は11月30日、FacebookとInstagramで違法な投稿を通報する手順をわかりやすくするというMetaの約束を受け入れました。これまで11〜20回のクリックが必要だった通報を2回で済むようにし、詐欺など内容の種類も選べるようにします。削除に不服を申し立てる手続きも同じように簡単にします。Metaは4か月以内に対応する必要があり、今回は罰金が科されませんでした。",
+      "why": "EUのネット規制法は最大で世界売上の6%の罰金があり得ます。Metaは中毒性のある設計をめぐる別の疑いも抱えています。",
+      "src": "The Next Web",
+      "url": "https://thenextweb.com/news/meta-eu-fine-illegal-content-reporting"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Microsoft、Copilotを365なしで販売開始",
+      "body": "米ギークワイヤーによると、Microsoftは12月1日から、企業向けのAIアシスタント「Copilot」を、WordやExcelなどの定額サービス「Microsoft 365」を契約していない会社にも売り始めます。これまではMicrosoft 365の契約が前提でした。11月の開発者向けイベント「Ignite」では大きく発表されず、あとから明らかになった変更です。価格などの細かい条件は報道では示されていません。",
+      "why": "AIだけ欲しい会社も取り込む作戦です。AWSやGoogleもAI付きの仕事アプリを強めており、客の奪い合いが激しくなります。",
+      "src": "GeekWire",
+      "url": "https://www.geekwire.com/2026/copilot-without-m365-and-more-news-you-didnt-hear-but-maybe-should-have-at-microsoft-ignite/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、赤い(RED)モデル5製品を正式発表",
+      "body": "Appleは11月30日、エイズ対策の募金活動「(RED)」の特別な赤い製品を5つ発表しました。AirPods Max 2、HomePod mini 2、Apple Watch Series 12、ストラップ付きのAirPods Pro 3、キーリング付きのAirTagです。注文は30日から受け付け、店頭には12月1日から並びます。前の号までは報道段階でしたが、今回Apple自身が正式に発表し、対象の製品名もはっきりしました。",
+      "why": "(RED)は20周年。年末商戦のさなかに話題をつくりつつ、社会貢献の姿勢も示す取り組みです。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-products/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Windows 11の次の大型版「27H2」、資料で判明",
+      "body": "米ウィンドウズ・レイテストによると、Microsoftのサポート資料に、Windows 11の新しい大型版「27H2」の名前が初めて登場しました。将来の量子コンピューターでも破られにくい暗号で、パソコン起動時の安全確認を守る仕組みに対応します。ただし27H2では任意の設定で、標準になるのはもっと後です。公開は2027年10月ごろの見込みとされますが、Microsoftは正式発表していません。",
+      "why": "毎年の小さな更新と違い、土台から作り直す大型版になるとの見方があります。会社のパソコン管理に影響しそうです。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIが「代わりに働く係」へ",
+    "body": "AWSはAIと一緒に書類を作るアプリ、GoogleはAIが用事を済ませる検索を構想し、MicrosoftはCopilotを単体でも売り始めました。AppleもSiriの答えを報道機関の記事で強化します。各社のAIは「質問に答える」から「仕事を代わりにこなす」へと競争の舞台を移しています。"
+  },
+  "calendar": [
+    { "when": "12/2（水）未明1時30分", "what": "AWSガーマンCEOの基調講演。OpenAIのアルトマンCEOも登壇予定（米国時間12/1朝）", "co": "amazon" },
+    { "when": "12/2（水）深夜2時", "what": "Apple、(RED)20周年の記念イベント（NYソーホー店、米東部12/1正午）", "co": "apple" },
+    { "when": "12/3（木）未明1時30分", "what": "AWSのデータとAIの基調講演（米国時間12/2朝）", "co": "amazon" },
+    { "when": "12/4（金）未明1時30分", "what": "AWSの技術イノベーション基調講演（米国時間12/3朝）", "co": "amazon" },
+    { "when": "12/9（水）", "what": "Microsoft 年次株主総会（米国時間12/8）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" }
+  ]
+}
