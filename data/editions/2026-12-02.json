@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-02",
+  "label": "12月2日（水）号",
+  "coverage": "11月30日〜12月2日",
+  "minutes": 5,
+  "points": [
+    "Amazon、初の「誰でも使える」AIモデルErgoを公開",
+    "AWSの舞台にOpenAIのアルトマン氏、新モデル提供へ",
+    "Apple、OpenAIへの訴えを強化　元幹部がMacを丸ごと複製と主張",
+    "Google、学校向けAIの扱いで民主党議員39人が調査要求"
+  ],
+  "items": [
+    {
+      "co": "amazon",
+      "headline": "Amazon、初の公開型AIモデル「Ergo」を発表",
+      "body": "Amazonのクラウド部門AWSは年次イベント「re:Invent」で、新しいAIモデル「Ergo（エルゴ）」を発表しました。中身（重み）を公開する「オープンウェイト」型で、企業は自社のサーバーに入れて改造したり、商品に組み込んだりできます。プログラムを書く作業が得意で、AWS上で使う料金は入力100万トークンあたり1ドル、出力は3ドルです。Amazonは他の公開型モデルより速く安いと説明しています。あわせて、Ergoを約5倍速く動かす新しい自社チップ「Trainium3SR」も試験提供を始めました。",
+      "why": "これまで自社AIを囲い込んできたAmazonが方針を転換しました。安さを武器に、企業のAI選びの主導権を握れるかが注目点です。",
+      "src": "GeekWire",
+      "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+    },
+    {
+      "co": "amazon",
+      "headline": "AWS基調講演にアルトマン氏　OpenAIの新モデル提供",
+      "body": "AWSのガーマンCEOの基調講演に、OpenAIのサム・アルトマンCEOが登場しました。セキュリティ向けの新しいAIモデル「GPT-6 Cyber」をAWSのAIサービス「Bedrock」で使えるようにし、OpenAIは利用者向けに計2500万ドル分のAWS利用券を用意します。AWSは今後2年でNvidia製のGPU（AI用の半導体）を200万個追加する計画も示しました。さらに、AIエージェント（自動で仕事をこなすAI）に身分証のようなIDを与える仕組みなど、安全対策の新サービスも並びました。",
+      "why": "OpenAIはかつてMicrosoftと深く結びついていました。AWSとの協力が広がり、クラウド3強のAI争いの構図が変わりつつあります。",
+      "src": "ITPro",
+      "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、OpenAIへの訴え強化　元幹部が資料を複製と主張",
+      "body": "Appleは11月30日、OpenAIなどを相手にした企業秘密の裁判で、訴えの内容を強める修正版を出しました。OpenAIのハードウェア責任者で元Apple幹部のタン氏が、退社直前の2024年1月に仕事用Macの中身を私物のパソコンへ丸ごと移し、数万件の社外秘ファイルを持ち出したと主張しています。製品の試作デザインや部品のコストも含まれていたとしています。OpenAI側は27日に「Appleこそ取引先に圧力をかけた」と反訴しており、争いは激しくなっています。",
+      "why": "OpenAIは独自のAI機器を開発中です。裁判の行方によっては、その計画やAppleとの関係に影響が出る可能性があります。",
+      "src": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/"
+    },
+    {
+      "co": "google",
+      "headline": "学校向けAIで民主党議員39人がGoogle調査を要求",
+      "body": "米下院の民主党議員39人は12月1日、司法省と連邦取引委員会（FTC）に、Googleの学校向けAIの方針を調べるよう求めました。Googleは、生徒用アカウントでAI機能を切った学校では、検索も初期設定で使えなくなる仕組みにしています。議員側は「検索の強さを使ってAIを押しつけている」と問題視し、ピチャイCEOにも12月15日までの回答を求めました。Googleは、答えをすぐ出さず手順を示す学習機能を出すと説明しています。",
+      "why": "検索とAIを抱き合わせにしているかどうかは、独占禁止法の論点になり得ます。教育の場でのAI利用ルールにも影響しそうです。",
+      "src": "Politico（Yahoo News掲載）",
+      "url": "https://www.yahoo.com/news/politics/articles/democrats-urge-probe-google-ai-150000376.html"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Microsoft、データセンターの電力源にメキシコ注目",
+      "body": "Microsoftでエネルギー分野を担当するウィリス副社長は12月1日、ワシントンで開かれたガス業界の会議で、メキシコを「眠れる巨人」と呼び、投資先として関心を示しました。AIを動かすデータセンターは大量の電気を使い、その多くは天然ガスの発電でまかなわれています。メキシコは石油やガスの資源が豊富で、同社はすでに国内2か所でデータセンターを運営しています。ウィリス氏は前週に国営石油会社ペメックスとも面会したと伝えられています。",
+      "why": "AIの拡大で、電力の確保が大手IT企業の最大の課題になっています。電源を国外にまで探しに行く動きが広がっています。",
+      "src": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/microsoft-eyes-mexico-energy-investments-for-data-center-growth-93CH-5059500"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、外出を促す新アプリ「IRL」を準備",
+      "body": "Metaが新しいSNSアプリ「IRL」を準備していることが、12月1日にApp Storeへ掲載されたページから分かりました。名前は英語の「現実の世界で」の略です。近所のライブや市場、クイズ大会などの小さなイベントを見つけ、友だちと「行きたい」を共有して一緒に出かける計画を立てられます。ページ上の公開予定日は2027年4月27日です。若い世代の「直接会いたい」という気持ちに応える狙いとみられますが、提供する国などはまだ分かっていません。",
+      "why": "画面を見る時間を増やしてきたMetaが、あえて外出を促すアプリを出します。若者を取り戻せるかが課題です。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"
+    },
+    {
+      "co": "google",
+      "headline": "Android 12月の更新　手話の文字化など",
+      "body": "Googleは12月1日、Androidスマホ向けの定期更新を発表しました。スマホ同士を近づけて写真などを送る機能が、Xiaomiなど他社の一部機種にも広がり、Googleフォトにも対応しました。車の画面で使うAndroid Autoでは、AIのGeminiに声で頼んでGmailを確認・要約できます。キーボードのGboardには、手話や指文字を文字に変える機能が加わります。危険にさらされやすい人向けの強い保護設定も追加されました。",
+      "why": "AIや便利機能をメーカーの垣根を越えて広げ、Android全体の魅力を高める狙いがあります。iPhoneとの競争にもつながります。",
+      "src": "9to5Google",
+      "url": "https://9to5google.com/2026/12/01/december-android-drop-2026"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：OpenAIをめぐる「味方」と「敵」",
+    "body": "AmazonはOpenAIのトップを自社イベントに招き、新モデルの提供で手を組みました。一方でAppleは、元幹部による資料持ち出しをめぐってOpenAIとの裁判を強めています。AI業界の中心にいるOpenAIとの距離の取り方が、各社の戦略の違いを映しています。"
+  },
+  "calendar": [
+    {
+      "when": "12/3（木）未明1時30分",
+      "what": "AWSのデータとAIの基調講演（米国時間12/2朝）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/4（金）未明1時30分",
+      "what": "AWSの技術イノベーション基調講演（米国時間12/3朝）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/9（水）",
+      "what": "Microsoft 年次株主総会（米国時間12/8）",
+      "co": "microsoft"
+    },
+    {
+      "when": "12/10（木）",
+      "what": "Microsoft希望退職の回答期限（米国時間12/9）",
+      "co": "microsoft"
+    }
+  ]
+}
