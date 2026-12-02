@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "label": "12月3日（木）号",
+  "coverage": "12月1日〜3日",
+  "minutes": 5,
+  "points": [
+    "授業でのGemini利用を巡りGoogleが保護者に提訴され、株価が下落",
+    "AWSが返答の速い新AIチップと、Nvidia製GPU200万個の追加計画を発表",
+    "MetaがAI専用の小型端末「Muse Charm」を299ドルで発売",
+    "英最高裁がAppleへの約5億ドルの特許料支払い命令を取り消し"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "授業のGemini巡りGoogleが提訴され株価下落",
+      "body": "米国8つの州の保護者が、学校向けの製品からGoogleのAI「Gemini」を外すよう求めて、テキサス州の連邦裁判所に訴えを起こしました。成績や心の健康、個人情報への悪い影響を心配しています。前日には下院の民主党議員約40人が、学校で検索とAIを抱き合わせていないか調べるよう当局に求めたばかりです。逆風が重なり、12月2日の米国市場でAlphabet株は一時約2.6%下がりました。米連邦取引委員会（FTC）の幹部も、学校でのAI利用を重く見ていると話しています（調査中かどうかは明言せず）。",
+      "why": "学校は将来の利用者を育てる大事な市場です。子どものAI利用への規制が強まれば、各社の教育向け戦略に影響します。",
+      "src": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5062003"
+    },
+    {
+      "co": "amazon",
+      "headline": "AWS、AIの返答を速める新チップと大量GPU計画",
+      "body": "Amazonのクラウド部門AWSは年次イベント「re:Invent」で、自社AIチップ「Trainium3」に高速メモリのチップを組み合わせた「Trainium3SR」を発表しました。質問の読み込みと答えの書き出しを2つのチップで分担し、自社AI「Ergo」の出力を1秒あたり400トークン（語のかけら）超から最大2,200まで速める見込みです。まずは限定公開で始めます。一方で、2028年末までにNvidia製のGPU（AI計算用の半導体）を200万個追加する計画も明らかにしました。",
+      "why": "自社チップを育てながらNvidia製も大量に買う二本立てです。AIの計算力の奪い合いが今も続いていることを示しています。",
+      "src": "The Decoder",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、AI専用の小型端末「Muse Charm」発売",
+      "body": "Metaは、キーホルダーほどの大きさのAI端末「Muse Charm」の注文受け付けを12月1日に始めました。価格は299ドルで、米Verizonの5G通信が12か月分無料で付きます。指紋センサーに触れるだけで、スマホを開かずにMetaのAI係「Muse」に話しかけられるのが特徴です。購入もこのAIに頼んで注文する仕組みで、iPhoneとAndroidの両方で使えます。報道によると、Metaの店舗には12月3日（米国時間）に並ぶ予定です。",
+      "why": "スマホを通さずにAIを使う新しい入り口づくりです。AppleやGoogleが握るスマホの力に挑む試みとして注目されます。",
+      "src": "Startup Fortune",
+      "url": "https://startupfortune.com/meta-puts-299-muse-charm-ai-keychain-on-sale-with-a-year-of-verizon-5g/"
+    },
+    {
+      "co": "apple",
+      "headline": "英最高裁、Appleへの約5億ドル支払い命令を破棄",
+      "body": "4G通信の特許を巡り、米Optis社がAppleに使用料を求めていた裁判で、英国の最高裁判所は12月2日、Appleに約5億200万ドル（利息は別）の支払いを命じた判決を取り消しました。金額の計算に、Googleが関わる別の契約を根拠として使ったのは誤りだったと判断しました。額は高等法院で別の裁判官が決め直します。両社は11月、最終的な額に合わせて調整できるライセンス契約を結び、世界での争いをやめることで合意しています。",
+      "why": "スマホの特許料をどう決めるかは業界全体の関心事です。Appleにとっては大きな支払いを減らせる可能性が出てきました。",
+      "src": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html"
+    },
+    {
+      "co": "google",
+      "headline": "Google検索の音声機能に新AI「Gemini 4」",
+      "body": "Googleは12月2日、声で会話できる新しいAIモデル「Gemini 4 Live」を発表し、検索で声を使って質問できる「Search Live」にも載せました。Googleによると、答えの音声が流れ始めるまでの時間は前のモデルの3分の1以下に縮みました。話しながら商品の比べ表や手順などの図を画面に出す機能も加わる予定で、数週間かけて世界で順に広がります。翻訳アプリでも、70以上の言語で精度が上がったとしています。",
+      "why": "検索は「打つ」から「話す」へ移りつつあります。速さと見やすさを高め、対話型AIとの競争に備える動きです。",
+      "src": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html"
+    },
+    {
+      "co": "meta",
+      "headline": "Instagram、AI表示のないリアル画像を広めず",
+      "body": "Metaは12月2日、Instagramで本物の写真と見分けにくいAI画像や動画に「AIで作った」という表示を求める取り組みを強めると発表しました。表示のない投稿は、フォローしていない人へのおすすめに出なくなり、くり返す人はアカウントごと対象外になります。アニメ風の絵や軽い加工は対象外です。Facebookでも、AIで作った人物を載せるページに新しい表示を設け、付けないと表示される回数が減ることがあります。",
+      "why": "本物そっくりのAI画像が増えるなか、SNSが自ら対策を強めた形です。こうした表示のルールは今後ほかの会社にも広がりそうです。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Microsoft AI責任者「AIに心はない」と発言",
+      "body": "MicrosoftでAI部門を率いるムスタファ・スレイマン氏が、米国のAI系動画配信者のインタビューで、チャットAIは次の言葉を予測するのが上手なだけで、心や感情があるように見えるのは錯覚だと語りました。AIの「気持ち」に配慮する他社の考え方は危険だとも主張しました。一方で、AIが自分自身を改良する動きはすでに始まっていて不安も感じると述べ、公開型のAIは公開前に専門の規制機関が試すべきだと提案しました。",
+      "why": "AIをどう扱うべきかは会社ごとに考えが分かれています。大手幹部の発言は、これからのルール作りの議論にも影響します。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/02/some-people-have-started-seeing-demons-in-the-models-a-top-microsoft-exec-says-your-ai-chatbot-cant-feel-a-thing-and-vows-microsoft-wont-treat-its-ai-the-way-anthropic-treats-claude-while/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIの「信頼のルール」づくり",
+    "body": "Googleは学校でのAI利用を巡って訴えられ、MetaはInstagramでAI画像の表示を厳しくしました。MicrosoftのAI責任者も、公開前に規制機関がAIを試す仕組みを提案しています。AIが暮らしに広がるほど、安全と透明性のルールが各社の大きな課題になっています。"
+  },
+  "calendar": [
+    { "when": "12/4（金）未明1時30分", "what": "AWSの技術イノベーション基調講演（米国時間12/3朝）", "co": "amazon" },
+    { "when": "12/4（金）", "what": "Muse Charm、Metaの店舗に並ぶと報道（米国時間12/3）", "co": "meta" },
+    { "when": "12/9（水）", "what": "Microsoft 年次株主総会（米国時間12/8）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" }
+  ]
+}
