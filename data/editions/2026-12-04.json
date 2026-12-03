@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "label": "12月4日（金）号",
+  "coverage": "12月2日〜4日",
+  "minutes": 5,
+  "points": [
+    "EUがMetaの詐欺広告対策は不十分と暫定判断、売上の最大6%の罰金も",
+    "Amazon、Kindleや書籍などで1,000人未満を削減と報道",
+    "AWS、データセンターの建設期間を約30か月から約12か月に短縮",
+    "Google、AIでゲームを作って公開できる実験ツール「Pillowfort」"
+  ],
+  "items": [
+    {
+      "co": "meta",
+      "headline": "EU、Metaの詐欺広告対策は「不十分」と暫定判断",
+      "body": "EUの欧州委員会は12月3日、FacebookとInstagramの詐欺広告への対応が、ネット利用者を守るEUの法律「デジタルサービス法」に違反している疑いがあると暫定的に判断しました。有名人になりすますAI製の偽広告などの危険性を十分に調べず、広告を出す偽アカウントも見抜けず、利用者が通報する仕組みも足りないと指摘しています。確定すれば世界の年間売上の最大6%の罰金があり得ます。Metaは判断に強く反論し、1年で詐欺関連の1,600万アカウントと1億5,900万件の広告を消したと説明しています。",
+      "why": "Metaの売上の柱は広告です。広告主の本人確認を厳しくするよう求められれば、広告の審査や収益の仕組みに影響が出るかもしれません。",
+      "src": "AP（News4JAX掲載）",
+      "url": "https://www.news4jax.com/business/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、Kindleや書籍部門などで人員削減と報道",
+      "body": "ロイターによると、Amazonは12月3日までに、書籍、電子書籍のKindle、法人向け通販のAmazon Business、人事の各部門で、事務系の社員を1,000人未満減らしました。会社は人数を明かさず、「比較的少数の職をなくす難しい決断をした」とだけ説明しています。Amazonは2025年10月に約1万4,000人、2026年1月に約1万6,000人を削減しており、発表済みの削減は合計3万人を超えました。ジャシーCEOは、AIで仕事が効率化するにつれて事務系の人員は減っていくと話しています。",
+      "why": "クラウドの大型イベントの最中の発表で、AIへの投資を増やしながら人件費を絞る、大手IT企業に共通する流れを示しています。",
+      "src": "Fox Business",
+      "url": "https://www.foxbusiness.com/fox-news-tech/amazon-cuts-white-collar-jobs-kindle-books-hr-units-annual-cloud-conference"
+    },
+    {
+      "co": "amazon",
+      "headline": "AWS、データセンターの建設期間を約12か月に短縮",
+      "body": "AWSは12月3日、年次イベント「re:Invent」の技術講演で、AIを動かすデータセンターづくりの工夫を説明しました。工場で作った部品を現地で組み立てる方式で、建設期間を約30か月から約12か月に縮めたといい、さらに半分にすることを目指します。自社開発のAIチップ「Trainium4」は、今の世代の10倍の計算性能で2027年後半に出す計画です。使った分だけ料金がかかる新しいストレージや、AIが危険な操作をする前にチェックする安全機能も紹介しました。",
+      "why": "AIの需要に設備が追いつかないことが業界の大きな課題です。建設を速くできれば、AIサービスを増やす競争で有利になります。",
+      "src": "Investing.com",
+      "url": "https://za.investing.com/news/stock-market-news/aws-at-reinvent-2026-betting-on-faster-ai-infrastructure-93CH-4609484"
+    },
+    {
+      "co": "google",
+      "headline": "Google、AIでゲームを作れる実験ツール「Pillowfort」",
+      "body": "Googleは12月3日、AIの助けを借りて2Dや3Dのゲームを作り、公開できる実験的なウェブツール「Pillowfort」を発表しました。最新AI「Gemini 4」を使い、遊びのルールや絵柄についての質問に答えたり、自分のスケッチを読み込ませたりして作ります。画面に直接書き込んで直しを指示でき、完成したゲームはリンク一つで人に遊んでもらえます。投稿した素材はAIの学習に使わないとしています。まずは米国の18歳以上が対象です。MetaやRobloxも同じようなツールを開発しています。",
+      "why": "プログラミングができなくてもゲームを作れる時代が近づいています。AIを使った「作る道具」の取り合いが各社で強まっています。",
+      "src": "Unite.AI",
+      "url": "https://www.unite.ai/google-announces-pillowfort-for-ai-assisted-game-creation/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Xbox、ゲーム発売前の「企画審査」を廃止",
+      "body": "MicrosoftのXboxは12月2日、ゲームを出すときの仕組みを大きく変えると発表しました。これまで開発を始める前に企画の承認が必要で、最長14営業日ほど待たされていましたが、この審査をなくします。認められた開発者は、市販のXbox本体を開発用の機械として使えるようになります。正式な審査なしで最大1万人に試しに遊んでもらうテストもできます。一方で、小さなゲームで実績（ゲーム内のごほうび）を乱発することには制限をかけます。パソコン向けの人気ストア「Steam」に近い、出しやすい場所を目指す動きです。",
+      "why": "ゲームを出す手間が減れば、Xboxで遊べる作品が増える可能性があります。ゲーム機事業の立て直しにつながるかが注目点です。",
+      "src": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/xbox/xbox-removes-concept-approval-for-game-publishing-moving-towards-steam"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、2026年のベストアプリを発表",
+      "body": "Appleは12月3日、その年に優れたアプリやゲームを選ぶ「App Store Awards」を発表しました。iPhoneの年間ベストアプリには、カメラアプリ「(Not Boring) Camera」が選ばれました。iPadは「Mockup」、Macはやることを管理する「Things 3」です。ゲームではiPhone部門が「BALL x PIT」、定額で遊び放題の「Apple Arcade」部門が「PowerWash Simulator」でした。社会に良い影響を与えたアプリも6本選ばれました。",
+      "why": "受賞作は世界中のApp Storeで大きく紹介され、利用者が一気に増えることがあります。小さな開発会社にとって大きなチャンスです。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/"
+    },
+    {
+      "co": "google",
+      "headline": "Google、チェコの価格比較サイトに和解金を支払い",
+      "body": "チェコの価格比較サイト「Heureka」は12月3日、Googleから和解金を受け取り、市場での強い立場を乱用されたとする争いが終わったと明らかにしました。金額は1,000万ユーロで、利息などを含めると約1,890万ドルです。8月にチェコの裁判所が支払いを命じていました。Googleは2017年、検索結果で自社の買い物比較サービスを優遇したとして、EUから24億2,000万ユーロの制裁金を科されています。Heurekaはスロバキアやハンガリーなどでも訴えを起こす予定です。",
+      "why": "EUの過去の判断をもとに、被害を受けた企業が個別に賠償を求める動きが広がっています。Googleには小さくない負担が続きそうです。",
+      "src": "ロイター（KFGO掲載）",
+      "url": "https://kfgo.com/2026/12/03/czech-price-site-heureka-says-it-received-google-settlement/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIに投資、人は絞る",
+    "body": "Amazonが事務系の人員を再び減らし、Microsoftも約6万人が対象の希望退職の締め切りが来週に迫っています。両社ともAIのための設備には巨額を投じる一方で、人件費を抑えて利益を守ろうとしています。AIが働き方を変えるという話が、大企業の人員計画にはっきり表れ始めています。"
+  },
+  "calendar": [
+    {
+      "when": "12/9（水）",
+      "what": "Microsoft 年次株主総会（米国時間12/8）",
+      "co": "microsoft"
+    },
+    {
+      "when": "12/10（木）",
+      "what": "Microsoft希望退職の回答期限（米国時間12/9）",
+      "co": "microsoft"
+    }
+  ]
+}
