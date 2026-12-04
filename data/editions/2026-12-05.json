@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "label": "12月5日（土）号",
+  "coverage": "12月3日〜5日",
+  "minutes": 5,
+  "points": [
+    "EUがAWSとAzureのクラウドを「門番」に指定する方向と報道",
+    "Meta幹部、スマホのような端末づくりも「考える」と発言",
+    "Google系のWaymo、企業価値約1,400億ドルで株売却を協議と報道",
+    "Amazon、AIおもちゃの出品を事前審査制に　多くを販売停止"
+  ],
+  "items": [
+    {
+      "co": "microsoft",
+      "headline": "EU、AWSとAzureのクラウドに厳しい規制か",
+      "body": "EUの欧州委員会が、AmazonのAWSとMicrosoftのAzureのクラウド事業を、巨大IT企業向けの法律「デジタル市場法」の「門番（ゲートキーパー）」に指定する準備をしていると、ロイターが関係者の話として報じました。2社で欧州クラウド市場の約55%を占めます。指定されると、ライセンスの条件などを変えるよう求められる可能性があります。判断は数週間以内とみられますが、まだ正式決定ではなく、両社は「市場は十分に競争的だ」などと主張しています。",
+      "why": "クラウドは多くの企業やサービスの土台です。規制で契約条件が変われば、乗り換えやすさや料金に影響する可能性があります。",
+      "src": "TechRadar",
+      "url": "https://techradar.com/pro/amazon-and-microsoft-might-soon-be-forced-to-significantly-change-the-way-they-do-business-in-europe"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta幹部、スマホ型の端末も「考える」",
+      "body": "Metaの最高技術責任者ボズワース氏がポッドキャストで、画面のある手持ち型の端末をつくるかと聞かれ「考えるだろう」と答えました。AIアシスタント「Muse」と組み合わせれば、過去にうまくいかなかったスマートウォッチも意味があるとも話しています。今週発売した299ドルの小型AI端末「Muse Charm」の反応を受け、スマホや腕時計の計画が復活したとの報道もあります。ただしMetaはスマホの発売を発表していません。",
+      "why": "スマホはAppleとGoogleが握る土台です。MetaがAIを武器に自前の端末を広げれば、スマホの勢力図が揺らぐかもしれません。",
+      "src": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/04/could-meta-take-on-the-iphone-its-cto-says-hed-consider-a-phone-like-device/"
+    },
+    {
+      "co": "google",
+      "headline": "Waymo、企業価値約1,400億ドルで株売却を協議か",
+      "body": "Alphabet傘下の自動運転タクシー会社Waymoが、社員の持つ株を外部の投資家に売る仕組みで、約5億ドル分の売却を話し合っているとブルームバーグが報じました。このときの会社の価値は約1,400億ドルで、2月に160億ドルを集めた時の約1,260億ドルより1割ほど高い水準です。投資会社のブラックストーンとセコイアが中心になる方向とされますが、話し合いは初期段階で、金額は変わる可能性があります。",
+      "why": "自動運転への期待の大きさを示す数字です。Alphabetにとって、検索や広告以外の新しい柱になれるかが注目されています。",
+      "src": "Bloomberg（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/waymo-eyes-140-billion-valuation-200929635.html"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、AIおもちゃの出品を事前審査制に",
+      "body": "Amazonは、AIと会話できるおもちゃを出品する業者に、事前の承認を受けることを求めるようにしました。すでに多くのAIおもちゃが売り場から外されています。きっかけは米NBCニュースの調査で、一部のおもちゃが子どもに危険な内容や性的な内容を答えることが分かったためです。150を超える子ども支援団体が、AmazonとeBayに販売中止を求めていました。また、AmazonはAIが利用者に代わって買い物をする「AIエージェント」にも、できることに制限をかけています。",
+      "why": "子ども向けAIの安全をどう守るかは世界共通の課題です。最大級の通販サイトの判断は、他の店やメーカーにも影響しそうです。",
+      "src": "Quartz",
+      "url": "https://qz.com/amazon-ai-toys-removed-seller-pre-approval-120326"
+    },
+    {
+      "co": "apple",
+      "headline": "折りたたみiPhone、画面修理の部品が不足",
+      "body": "Appleの折りたたみ型「iPhone Duo」で、画面の修理に使う部品が足りていないと、ブルームバーグのガーマン記者が報じました。店舗向けの社内文書で、部品や交換用の端末が不足しており、改善は「まもなく」と伝えているといいます。Duoは約2,000ドルと高価で、画面の割れや、折り目付近の盛り上がりなどの不具合が指摘されています。Appleは最初は新品と交換していましたが、最近は修理を優先するよう方針を変えていました。Appleはコメントしていません。",
+      "why": "高価な新型の品質や修理体制は、ブランドへの信頼に直結します。折りたたみスマホ市場が広がるかにも関わります。",
+      "src": "Gizmodo",
+      "url": "https://gizmodo.com/remember-those-cracking-iphone-duo-screens-apple-is-reportedly-having-a-hard-time-repairing-them-2000848415"
+    },
+    {
+      "co": "google",
+      "headline": "Google、医療向けの公開AI「MedGemma 2」",
+      "body": "Googleは、医療向けに作った無料で使える公開型AIモデル「MedGemma 2」を発表しました。開発者が自分のサーバーで動かせるほか、小さい版はスマホやノートパソコンでも動きます。許可を得たカルテから情報を探したり、診療の指針に沿って質問に答えたりする作業を手伝えるとしています。前のMedGemmaは1,000万回以上ダウンロードされました。病院などが使うときは、開発者側で安全性を確かめる必要があります。",
+      "why": "ネットにつながない端末でも動く医療AIは、個人情報を外に出したくない病院などで使いやすく、医療現場のAI活用を後押しします。",
+      "src": "Google Research",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIとITの巨人に「歯止め」",
+    "body": "EUはMetaの詐欺広告対策を不十分と判断し、AWSとAzureのクラウドにも新たな規制をかける方向と報じられました。Amazonは自らAIおもちゃの販売を絞りました。急拡大するAIとクラウドに、当局と企業の両方からブレーキをかける動きが目立った1週間でした。"
+  },
+  "calendar": [
+    {
+      "when": "12/9（水）",
+      "what": "Microsoft 年次株主総会（米国時間12/8）",
+      "co": "microsoft"
+    },
+    {
+      "when": "12/10（木）",
+      "what": "Microsoft希望退職の回答期限（米国時間12/9）",
+      "co": "microsoft"
+    }
+  ]
+}
