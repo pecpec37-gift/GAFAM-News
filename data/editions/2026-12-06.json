@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-06",
+  "label": "12月6日（日）号",
+  "coverage": "12月3日〜5日",
+  "minutes": 5,
+  "points": [
+    "Chrome、来年3月から一部の暗号方式を使う証明書を信頼しない方針",
+    "OpenAIの売上が目標を約2割下回ると報道、AI関連株が売られる",
+    "MetaがGoogleのAI半導体を大量に借りる交渉が最終段階と報道",
+    "Amazon、衛星ネット用にロケット打ち上げ120回分を一括発注"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "Chrome、P-256方式の認証局を来年3月に締め出し",
+      "body": "Googleは、ウェブの安全な通信を保証する「証明書」の発行元（認証局）のうち、P-256という暗号方式の鍵を使うものを、2027年3月15日からChromeで信頼しないと発表しました。対象のサイトを開くと全画面の警告が出るため、サイト運営者は期限までに証明書の差し替えが必要です。直前には米国家安全保障局（NSA）が、AI企業から暗号の安全性に関わる新たな発見の報告があったとして、量子時代に備えた暗号への移行を急ぐよう呼びかけていました。ただし米政府は「すぐに広く危険になるものではない」としています。",
+      "why": "世界で最も使われるブラウザの決定で、多くのサイトが対応を迫られます。AIが暗号の世界にも影響し始めた象徴的な出来事です。",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS出資のOpenAI、売上が伸び悩みと報道",
+      "body": "米ウォール・ストリート・ジャーナルは、ChatGPTを運営するOpenAIの年換算の売上が11月末時点で約500億ドルと、9月末からほぼ横ばいで、年末の社内目標を約2割下回っていると報じました。新モデルの普及が想定より遅いことが一因とされます。報道を受けて12月4日は、AI向けのクラウドや半導体の関連株が大きく値下がりしました。OpenAIは非上場で、数字は会社が正式に公表したものではありません。Microsoftは同社の大株主で、AI事業でも深く結びついています。",
+      "why": "AIへの巨額投資が本当に回収できるのか、という市場の不安を強める材料です。出資するMicrosoftの業績にも関わります。",
+      "src": "TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/openai-revelation-rattles-wall-street"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、Google製AIチップを大量に借りる交渉と報道",
+      "body": "米ブルームバーグによると、Metaは、Googleが設計したAI用半導体「TPU」を使った計算能力を大量に借りる契約の交渉を進めています。GoogleとBlackstoneが出資する新会社Crux AIから約375メガワット分を5年間借りる案のほか、Google Cloudとの直接契約も詰めており、規模は数百億ドルに達する可能性があるといいます。条件はまだ確定していません。AI半導体ではNvidiaが大きなシェアを持ちますが、MetaはNvidiaやAMDに加えて調達先を広げる形です。",
+      "why": "ライバル同士のMetaとGoogleが手を組む動きで、Nvidia一強のAI半導体市場にGoogleが食い込めるかの試金石になります。",
+      "src": "TheStreet",
+      "url": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、衛星ネット用にロケット120回分を発注",
+      "body": "Amazonは、宇宙企業Blue Originの大型ロケット「New Glenn」の打ち上げを120回分発注しました。12月3日にBlue Originが発表したものです。衛星インターネット「Amazon Leo」（旧Project Kuiper）の次世代の衛星を打ち上げるためで、打ち上げは2029年から始まる予定です。金額は公表されていませんが、打ち上げ契約として史上最大級とみられています。Amazon Leoは、SpaceXの「Starlink」に対抗するサービスで、現在の計画では約3,200基の衛星を使います。",
+      "why": "宇宙からのネット接続はStarlinkが先行しており、Amazonが長期的に本気で追いかける姿勢をはっきり示しました。",
+      "src": "Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Microsoft、法人向けCopilotを単体で販売",
+      "body": "Microsoftは、企業向けのAIアシスタント「Copilot」を、Officeなどをまとめた「Microsoft 365」の契約がなくても使える単体プランとして売り出しました。料金は1人あたり月21ドル（年契約）で、発売記念価格は月18ドルです。OpenAIやAnthropicのAIモデルを使えるほか、GoogleのWorkspaceともつなげられます。Microsoftは、ChatGPTやClaudeの企業向けプランより安く済むとする調査結果を紹介しています。",
+      "why": "Officeを使っていない企業にも売り込める形にし、企業向けAIの顧客争いで値段を武器に攻める姿勢です。",
+      "src": "TechRadar",
+      "url": "https://techradar.com/pro/microsoft-will-now-sell-business-copilot-without-you-needing-a-microsoft-365-subscription"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、久々の（RED）製品を5つ発売",
+      "body": "Appleは、売上の一部をアフリカのエイズ対策などに寄付する「（PRODUCT）RED」の製品を5つ発売しました。AirPods Max 2（549ドル）、HomePod mini 2（149ドル）、Apple Watch Series 12のチタン版（699ドル）などで、米国をはじめ数十の国と地域で販売しています。世界エイズデーにあわせ、12月2日〜4日にApple Payで買い物をすると1件5ドルを寄付する取り組みも行いました（上限300万ドル）。一方、色が真っ赤ではない製品もあり、ファンからは物足りないとの声も出ています。",
+      "why": "年末商戦の話題づくりと社会貢献を兼ねた取り組みです。ブランドの印象を保つうえで、こうした企画も大切な役割を果たします。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/apple-just-released-five-new-products/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIは「どこで稼ぐか」の勝負へ",
+    "body": "OpenAIの売上の伸び悩みが報じられ、AIへの巨額投資が回収できるのかに市場の関心が集まっています。MicrosoftはCopilotを値下げ気味に単体販売し、MetaはGoogleのチップを借りて調達先を広げるなど、各社は費用と収入のバランスを強く意識し始めています。"
+  },
+  "calendar": [
+    { "when": "12/9（水）", "what": "Microsoft 年次株主総会（米国時間12/8）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" }
+  ]
+}
