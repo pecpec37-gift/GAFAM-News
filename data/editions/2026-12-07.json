@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "label": "12月7日（月）号",
+  "coverage": "12月4日〜6日",
+  "minutes": 5,
+  "points": [
+    "Appleが「AIエージェント用のApp Store」を社内で検討と報道",
+    "YouTube、AIだけで作った曲は有料会員の分配金の対象外に",
+    "ナデラCEO「AI業界は使ってよいという信頼を取り戻すべき」",
+    "Amazon、次の自社AIチップ用メモリーを韓国2社と協議"
+  ],
+  "items": [
+    {
+      "co": "apple",
+      "headline": "Apple、AIエージェント用のApp Storeを検討と報道",
+      "body": "米ブルームバーグの記者が12月6日、AppleがAIエージェント（人に代わってアプリを操作したり買い物をしたりするAI）向けのApp Storeを社内で話し合っていると伝えました。案の一つは、アプリを入れると、そのアプリ専用のエージェントも一緒に入る仕組みです。Apple自身のエージェントは他社より1年以上遅れており、出せるのは2027年末までとの見方も報じられました。Appleは報道を認めておらず、まだ未確定の話です。",
+      "why": "AIが人の代わりにアプリを使う時代になると、App Storeの手数料という大きな収益源が揺らぐおそれがあり、その守り方が問われます。",
+      "src": "Android Pure（Bloomberg報道を紹介）",
+      "url": "https://www.androidpure.com/apple-ai-agent-app-store/"
+    },
+    {
+      "co": "google",
+      "headline": "YouTube、AIだけで作った曲は会員料金の分配外に",
+      "body": "YouTubeは、すべてAIで作られた音楽を、有料会員の料金から歌手などに配るお金の対象から外すと発表しました。ただし広告による収入は引き続き得られ、AI音楽の禁止ではありません。あわせて、有名歌手の声をAIでまねた動画を見つけ、本人側が削除を求められる道具を用意します。質の低いAI音楽をおすすめに出しにくくし、AIが大きく関わった曲にはラベルも付けます。音楽配信では、ほかの会社もAI曲を禁止したり印を付けたりする動きが相次いでいます。",
+      "why": "AI曲が大量に出回る中、人間の音楽家の取り分をどう守るかは音楽配信全体の課題で、最大級の動画サイトの対応は業界の目安になります。",
+      "src": "Axios",
+      "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    },
+    {
+      "co": "microsoft",
+      "headline": "ナデラCEO「AIは信頼を取り戻す必要」",
+      "body": "MicrosoftのナデラCEOは米メディアのインタビューで、AIアシスタント「Copilot」は使いたい時だけ出てくるように作っていると説明しました。そのうえで、AI業界は人の仕事を奪うのではなく助けるものだと示し、「使ってよい」という信頼を取り戻さなければならないと語りました。一方、仕事用パソコンにCopilotのアプリが自動で入ったり、一部の版では切れなかったりする点との食い違いを指摘する声も出ています。",
+      "why": "AIの押し付けへの反発が強まる中、最大手の一つがトップ自ら「信頼」を口にしたことは、今後のWindowsやOfficeの作り方に影響しそうです。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/05/only-there-when-you-want-it-satya-nadella-insists-copilot-isnt-forced-on-you-but-admits-the-ai-industry-has-to-earn-back-the-permission-after-a-massive-b/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、次世代AIチップのメモリーを韓国2社と協議",
+      "body": "韓国経済新聞によると、Amazonは2027年後半に出す予定の自社AIチップ「Trainium4」に使う高性能メモリー（HBM4など）について、サムスン電子とSKハイニックスと話し合っています。Amazonの半導体部門の共同創業者が取材に計画を認めたとされますが、正式な契約はまだ報じられていません。チップの製造そのものは台湾TSMCに引き続き任せる方針だといいます。Amazonは先週の年次イベントでも新しいAIチップを発表しており、自社チップの強化を急いでいます。",
+      "why": "AI用チップは高性能メモリーがないと作れず、奪い合いが続いています。自社チップでNVIDIA頼みを減らすAmazonの戦略の要です。",
+      "src": "Stocktwits（韓国経済新聞の報道を紹介）",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、データセンターは年の9割を外気で冷却",
+      "body": "Amazonは、自社のデータセンター（大量のサーバーを置く建物）の多くが、1年の約9割は水を使わず外の空気だけで冷やせていると説明しました。暑い日だけ水を蒸発させて冷やす方式に切り替えます。2025年の水の使用効率は2021年より52%改善し、業界平均より7倍効率がよいとしています。AI用の発熱が大きいチップには、密閉した液体で冷やす装置を使っています。下水を処理した再生水だけで動く施設も26か所あるとしています。",
+      "why": "AIの普及でデータセンターの電気と水の使い方に地域住民の目が厳しくなっており、各社は説明に力を入れています。",
+      "src": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIに「ルールと信頼」を",
+    "body": "YouTubeはAI音楽の扱いに線を引き、ナデラ氏はAIへの信頼回復を口にし、AppleはAIエージェントをApp Storeの仕組みに組み込む方法を探っていると報じられました。AIを広げる段階から、人が安心して使えるルールを整える段階へと、各社の関心が移りつつあります。"
+  },
+  "calendar": [
+    { "when": "12/9（水）", "what": "Microsoft 年次株主総会（米国時間12/8）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" }
+  ]
+}
