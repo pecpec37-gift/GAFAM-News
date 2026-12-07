@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-08",
+  "label": "12月8日（火）号",
+  "coverage": "12月6日〜7日",
+  "minutes": 5,
+  "points": [
+    "MetaのAI代理人「Muse」、EUでも使えるように",
+    "Bezos氏のBlue Origin、初の外部資金100億ドル超　Amazonも出資",
+    "Microsoft・Nvidia・OpenAI、AIエージェント同士のデータ共有で団体結成と報道",
+    "Google、米NSAの要請でAIによる暗号研究を一時停止と報道"
+  ],
+  "items": [
+    {
+      "co": "meta",
+      "headline": "MetaのAI代理人「Muse」、EUで提供開始",
+      "body": "Metaは12月7日、利用者の代わりに作業をこなすAI「Muse」をEUで使えるようにしたと発表しました。対象は18歳以上で、スマホのアプリやWebサイト、WhatsAppから使えます。メールの送信や旅行の予約、書類の記入などを代行し、送信や購入など大事な操作の前には必ず確認を求めます。基本は無料で、たくさん使う人向けに有料プランもあります。会話の内容は広告には使わないとしています。米国、カナダ、英国に続く展開です。",
+      "why": "個人データの規制が世界で最も厳しいEUで始めたことで、AI代理人を世界規模で広げる競争がGoogleやOpenAIとの間で一段と激しくなります。",
+      "src": "About Meta",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Blue Origin、100億ドル超を調達　Amazonも出資",
+      "body": "Amazon創業者のベゾス氏が持つ宇宙企業Blue Originが12月7日、初めて外部から資金を集め、100億ドル以上を調達したと発表しました。企業価値は1,400億ドルを超えます。Amazonのほか、NvidiaやOpenAI、大手金融機関などが出資しました。Amazonの出資額は明かされていません。Amazonは数日前、衛星ネット「Amazon Leo」のためにBlue Originのロケット打ち上げを120回分追加で発注したばかりです。",
+      "why": "Amazonは衛星ネット事業で打ち上げをBlue Originに大きく頼っており、出資で関係が一段と深まります。ベゾス氏が両社に関わる点も注目されます。",
+      "src": "GeekWire",
+      "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS・Nvidia・OpenAI、AI同士の連携で団体と報道",
+      "body": "Microsoft、Nvidia、OpenAIの3社が、別々の会社のAIエージェント（自分で作業を進めるAI）同士がデータをやり取りしやすくするための団体を作ると、Bloombergが報じました。メモアプリのNotionも加わり、ほかの企業にも参加を呼びかけています。今のAIエージェントは会社ごとにバラバラに動きがちで、作業の途中の情報を引き継ぎにくいという課題があります。各社は報道へのコメントを出していません。",
+      "why": "AIエージェントの「共通ルール」づくりの主導権争いです。決まり方しだいで、どの会社のAIが仕事の現場で中心になるかが変わります。",
+      "src": "Yahoo Finance（Reuters）",
+      "url": "https://ca.finance.yahoo.com/news/nvidia-openai-microsoft-form-consortium-173107909.html"
+    },
+    {
+      "co": "google",
+      "headline": "Google、NSAの要請でAI暗号研究を停止と報道",
+      "body": "ロイターによると、GoogleはAIを使った暗号の研究を、米国の情報機関NSAの求めに応じて11月に事実上止めました。OpenAIとAnthropicも同様に止めているとされます。NSAは、この分野の研究者に政府の資格審査を求めることや、重要な発見を先にNSAへ知らせることなどを検討していると伝えられています。きっかけは、AIがネットの暗号の弱点を見つけたと各社が明かしたことです。各社とNSAはコメントしていません。",
+      "why": "AIの力が国の安全に直結し始め、政府が研究の進め方に口を出す流れが強まっています。暗号は買い物や銀行など、ネットの安全を支える土台です。",
+      "src": "The Block（Reuters報道）",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Microsoft株、2020年3月以来の大幅な週間下落",
+      "body": "Microsoftの株価は12月4日までの1週間で8.7%下がり、2020年3月以来の大きな週間下落になりました。11月の最高値からは約19%低い水準です。法人向けサービス責任者が、Microsoft 365の大規模障害について「世界を失望させた」と謝罪し、補償のため今四半期のクラウド売上の伸びが1〜2ポイント下がる可能性を示したことが響きました。出資先OpenAIの売上が伸び悩んでいるとの報道も重なりました。",
+      "why": "障害の補償や提携先の不振が、業績見通しに直接影響することが示されました。12月8日（米国時間）の株主総会での説明も注目です。",
+      "src": "PrimeXBT",
+      "url": "https://primexbt.com/news/microsoft-stock-posts-worst-week-since-2020-as-sp-500-barely-moves"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、Mac向け保証「AppleCare+」の料金を改定",
+      "body": "Appleが米国のオンラインストアで、Mac向けの延長保証「AppleCare+」の料金をひっそり見直しました。月払いや年払いの料金は機種によって最大5ドル上がる一方、3年分を前払いするプランのいくつかは値下げされました。新しく買うMacと、購入から60日以内で加入できる端末が対象です。今のところ変更は米国のみで、日本での扱いは示されていません。Appleは最近、家族でまとめて入れる定額の保証プランも米国で始めています。",
+      "why": "毎月払う定額サービスの値上げは、Appleが力を入れる「サービス収入」を増やす動きの一つです。日本に広がるかも気になる点です。",
+      "src": "MacDailyNews",
+      "url": "https://macdailynews.com/2026/12/07/apple-quietly-revises-applecare-pricing-across-mac-lineup-with-subscription-hikes-and-fixed-term-discounts/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIエージェントの「広げ方」争い",
+    "body": "MetaはMuseをEUへ広げ、MicrosoftはNvidiaやOpenAIとAIエージェント同士をつなぐ団体づくりに動きました。作業を代わりにこなすAIは、性能だけでなく「どれだけ多くの国やアプリで使えるか」が勝負になりつつあります。"
+  },
+  "calendar": [
+    { "when": "12/9（水）", "what": "Microsoft 年次株主総会（米国時間12/8）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" }
+  ]
+}
