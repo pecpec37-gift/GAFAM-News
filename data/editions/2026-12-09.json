@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-09",
+  "label": "12月9日（水）号",
+  "coverage": "12月7日〜8日",
+  "minutes": 5,
+  "points": [
+    "EUがAWSとAzureを巨大IT規制の「門番」に正式指定。Amazonは不服申し立てへ",
+    "Microsoft、危険なAIの公開を政府が止められる法律を米議会に求める",
+    "Apple Watchの「常に聞き取るAI」に米国の州当局が調査の動き",
+    "Appleは来年前半に新製品8つと報道。Pixel 6は更新終了"
+  ],
+  "items": [
+    {
+      "co": "amazon",
+      "headline": "EU、AWSとAzureを「門番」に指定",
+      "body": "EUの欧州委員会は12月8日、AmazonのクラウドサービスAWSとMicrosoftのAzureを、巨大IT企業を縛る「デジタル市場法」の「門番（ゲートキーパー）」に指定しました。クラウドでは初めてです。両社は6か月以内に、利用企業の非公開データを自社の競争に使わない、データを持ち出しやすくする、解約に不当な条件を付けない、といった義務に対応する必要があります。別の法律で、2027年1月12日からはクラウドの乗り換え料金も取れなくなります。Amazonは判断に反対し、異議を申し立てる方針です。",
+      "why": "クラウドは多くの企業やサービスの土台です。乗り換えが楽になれば料金競争が進む可能性があり、日本企業の欧州事業にも影響します。",
+      "src": "Poland Insight",
+      "url": "https://polandinsight.com/eu-aws-microsoft-azure-dma-cloud-gatekeepers-december-2026/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS、危険なAIを止める法律を議会に要望",
+      "body": "Microsoftのブラッド・スミス社長は12月8日、AIの安全を守る法律を2027年前半に超党派で作るよう米議会に求めました。柱は5つで、最も危険なAI能力の開発・利用に法的な制限をかける、最先端AIの政府による試験を義務にする、巨大な計算能力を求める客の身元をクラウド会社が確認する、事故への備え、国際協力です。政府が危険と判断したAIの公開を止めたり遅らせたりできるようにする案です。大企業がルールを有利に作る危険があることも認めました。",
+      "why": "AIを売る側の大手が自ら規制強化を求めるのは異例です。米国のAIルール作りの議論が来年に向けて動き出すきっかけになりそうです。",
+      "src": "GeekWire",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple Watchの「聞き取りAI」に州当局が調査",
+      "body": "米メディア404 Mediaによると、Apple Watchの新しいAI機能「Live Rewind」と「Siri Recap」について、ニューハンプシャー州の司法当局が調べており、Appleと連絡を取っていると明らかにしました。これらは周りの会話を常に聞き取り、文字にしたり要約したりする機能で、今は試験版にだけ入っています。記者の検証では、カフェで他人の会話まで記録されました。イリノイ州も被害があれば苦情を受け付けるとしています。Appleはコメントを出していません。",
+      "why": "録音に全員の同意が必要な州もあります。便利なAIとプライバシーの線引きが、正式公開の時期や中身を左右しそうです。",
+      "src": "State of Surveillance（404 Media報道の要約）",
+      "url": "https://stateofsurveillance.org/news/daily-surveillance-briefing-december-8-2026/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、来年前半に新製品8つと報道",
+      "body": "米ブルームバーグのマーク・ガーマン記者の報道として、Appleが2027年前半に8つの新製品を出す計画だと伝えられました。まず価格を抑えた製品として、入門向けiPad、MacBook Air、MacBook Neo、iPhone 18、iPhone 18eが出る見込みです。続いてiPad Air、iPad Pro、iPhone Air 2が来るとされ、こちらは海外での量産準備が遅れているといいます。Appleは発表していないため、あくまで報道段階の情報です。",
+      "why": "安めの製品から先に出す流れは、物価高で買い控える人を取り込む狙いとみられます。買い替えを考える人の判断材料になります。",
+      "src": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/"
+    },
+    {
+      "co": "google",
+      "headline": "Pixel 6と6 Pro、ソフト更新が終了",
+      "body": "Googleは、2021年発売のスマホ「Pixel 6」と「Pixel 6 Pro」へのソフトウェア更新を正式に終えました。サポートページで、OSの更新もセキュリティ更新も受けられない機種に加わっています。本来は10月で終わる予定でしたが、10月と12月に追加のセキュリティ更新が配られていました。最後の版はAndroid 17の途中版で、来年のAndroid 18は届きません。廉価版のPixel 6aは2027年半ばごろまで更新が続く見込みです。",
+      "why": "セキュリティ更新が止まったスマホは、使い続けると危険が増えます。日本でも売れた機種なので、持ち主は買い替えを検討する時期です。",
+      "src": "9to5Google",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、データセンター計画の口止め契約を廃止",
+      "body": "Metaは、AI用データセンターの建設計画について、州や市町村の担当者に求めてきた秘密保持契約（口止めの約束）をやめると発表しました。担当者が計画の情報を住民と共有し、質問に答えられるようにするためだと説明しています。巨大なデータセンターは電気や水を大量に使うため、地元の反発が各地で起きています。Microsoft、Amazon、OpenAIも同じような見直しをしているといいます。",
+      "why": "AIの計算基地づくりは地域の理解なしには進みません。透明性を高める動きが業界全体に広がりつつあります。",
+      "src": "MyAllies News（The Verge配信）",
+      "url": "https://news.apps.myallies.com/article/644327/meta-eliminates-non-disclosure-agreements-for-ai-data-center-projects"
+    },
+    {
+      "co": "google",
+      "headline": "検索データの他社提供、報告期限を延期",
+      "body": "Googleの検索事業が独占にあたるとされた米国の裁判で、メータ判事は12月7日、Googleの検索データをライバルに渡すための契約ひな形について、当事者の報告期限を12月11日から15日に延ばしました。司法省側とGoogleが、裁判所に頼らず意見の違いを縮める時間を取るためです。延長は8月以来4回目です。ひな形が固まるまで、ライバルのAI企業や検索会社はデータを受け取れません。",
+      "why": "Googleの持つ検索データが他社に渡れば、検索やAIの競争が変わります。手続きの遅れは、その時期がずれ込むことを意味します。",
+      "src": "PPC Land",
+      "url": "https://ppc.land/report-on-sharing-googles-search-data-with-rivals-moves-to-december-15/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：規制がAIとクラウドに追いつく",
+    "body": "EUはクラウド大手2社に新たな義務を課し、米国ではMicrosoft自らがAI規制の法律を求めました。Apple Watchの聞き取り機能やGoogleのデータ提供命令も含め、巨大ITの「便利さ」に公的なルールが重なる場面が増えています。"
+  },
+  "calendar": [
+    { "when": "12/10（木）", "what": "Microsoft希望退職の回答期限（米国時間12/9）", "co": "microsoft" },
+    { "when": "12/10（木）", "what": "Googleのスマートグラス、米国で出荷開始", "co": "google" },
+    { "when": "12/16（水）", "what": "Google検索データ共有ひな形の報告期限（米国時間12/15）", "co": "google" },
+    { "when": "12/22（火）", "what": "Google検索データ配信の契約を巡る審理（米国時間12/21）", "co": "google" }
+  ]
+}
