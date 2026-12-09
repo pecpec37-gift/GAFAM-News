@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-10",
+  "label": "12月10日（木）号",
+  "coverage": "12月8日〜9日",
+  "minutes": 5,
+  "points": [
+    "Meta、EUの裁判で敗訴。利用者データを使う広告の制限が維持される",
+    "英国の競争当局が、WhatsAppから他社AIを締め出した疑いでMetaを調査",
+    "Google、仕事用AI「Gemini エージェント」を世界に拡大。他社AIも選べる",
+    "Appleのアプリストアや音楽配信が世界で5時間以上つながらない障害"
+  ],
+  "items": [
+    {
+      "co": "meta",
+      "headline": "Meta、EU裁判で敗訴　広告データの制限は有効",
+      "body": "EUの一般裁判所は12月9日、Metaの訴えを退けました。争点は、EUの個人データ保護の委員会が2023年10月に出した緊急の命令です。この命令は、FacebookやInstagramで集めた利用者の行動データを、本人の同意なしにねらい撃ち広告へ使うことを、欧州全体で禁じるものでした。Metaは「急ぐ必要はなかった」「権限を超えている」などと主張しましたが、裁判所はすべて認めませんでした。Metaは2か月あまりのうちに、EUの最高裁にあたる司法裁判所へ上訴できます。",
+      "why": "Metaの稼ぎ頭である広告のやり方に、欧州の当局が強い歯止めをかけられることが、裁判でもはっきり確認されたためです。",
+      "src": "PPC Land",
+      "url": "https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/"
+    },
+    {
+      "co": "meta",
+      "headline": "英当局、WhatsAppの他社AI締め出しでMeta調査",
+      "body": "英国の競争・市場庁（CMA）は12月9日、MetaがWhatsAppから他社のAIアシスタントを締め出していないか、正式な調査を始めました。Metaは企業向けの接続の仕組みのルールを変え、2026年1月からChatGPTなど汎用AIの利用を禁止しています。一方で自社のAI「Muse」は目立つ場所に置いています。CMAは調査中でも他社AIを戻させる「暫定措置」を検討中です。Metaは「Museはその仕組みを使っておらず、介入の理由はない」と反論しています。",
+      "why": "毎日多くの人が使うチャットアプリで、AIの入り口を自社だけで固めてよいのかが、欧州に続き英国でも問われ始めました。",
+      "src": "PPC Land",
+      "url": "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/"
+    },
+    {
+      "co": "google",
+      "headline": "Google、仕事用AIエージェントを世界に拡大",
+      "body": "Googleのピチャイ CEOは12月9日、10月に発表した企業向けの「Gemini エージェント」を世界中で使えるようにすると発表しました。GmailなどのWorkspaceの中で使え、社内データの保管サービス（DatabricksやSnowflake）に普段の言葉で質問できます。決まった作業をこなす小さなAI「minis」はプログラムを書かずに作れます。使うAIは自社のGemini 4のほか、AnthropicのClaudeも選べ、翌週にはOpenAIのモデルも加わる予定です。",
+      "why": "事務作業をAIに任せる市場で、MicrosoftやSalesforceなど業務ソフト大手との競争が一段と激しくなります。",
+      "src": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+    },
+    {
+      "co": "apple",
+      "headline": "App StoreやApple Musicで世界的な障害",
+      "body": "日本時間12月9日の午前9時半ごろから、App Store、Apple Music、Apple TV、ポッドキャストなどが世界中で使いにくくなりました。アプリのダウンロードやアプリ内での購入が失敗したり、音楽や動画が再生できなかったりしました。開発者向けのサービスも止まりました。主なサービスは午後3時ごろまでに復旧し、障害は5時間以上続きました。Appleは原因を公表していません。11月17日にも別の障害が起きていました。",
+      "why": "支払いや仕事にも使われる大事な基盤だけに、短い間に障害が続くと、利用者や開発者の信頼に大きくかかわります。",
+      "src": "MacDailyNews",
+      "url": "https://macdailynews.com/2026/12/09/worldwide-outage-disrupts-app-store-apple-music-and-apple-tv-for-over-five-hours/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、生鮮品の当日配達を3,000都市超に",
+      "body": "Amazonは12月8日、野菜や肉などの生鮮食品を当日に届けるサービスが、米国の3,000以上の市や町で使えるようになったと発表しました。2025年8月に始めた時は約1,000か所でした。アプリには、スーパーの売り場のように選べる「食料品」タブを新設。3時間ごとの配達時間帯の指定や、家族で共有できる買い物リスト、果物の熟れ具合の好みの設定も加えました。生鮮品や日用品の売上は、この1年で約2,500億ドル（取扱額）にのぼります。",
+      "why": "毎週の食料品の買い物を取り込めれば、Amazonを開く回数が増え、米国のスーパー各社との競争が一段と強まります。",
+      "src": "Grocery Dive",
+      "url": "https://www.grocerydive.com/news/amazon-expands-same-day-grocery-delivery-perishables-app-website-updates-ecommerce-delivery/876727/"
+    },
+    {
+      "co": "google",
+      "headline": "Google、画像AI「Nano Banana 3」を公開",
+      "body": "Googleは12月8日、画像を作ったり直したりするAIの新版「Nano Banana 3」を公開しました。写真の中の一つの物だけを選んで直せるほか、1枚の絵を背景・物・文字の「層」に分けて編集できます。背景を透明にしたステッカー作りや、画面の大きさを最大8Kまで引き上げる機能もあります。Geminiアプリや検索、Adobe・Figmaなど他社のデザインソフトでも使えます。AIで作ったことを示す見えない透かしも付きます。",
+      "why": "画像を一から作り直さずに一部だけ直せるため、AIが広告や資料づくりなど仕事のデザイン作業に入り込みやすくなります。",
+      "src": "Google公式ブログ",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS、月例更新で過去最大級1,326件の欠陥を修正",
+      "body": "Microsoftは米国時間12月8日、毎月恒例のセキュリティ更新を配りました。直した欠陥は1,326件で、11月の1,093件をさらに上回りました。うち105件は最も深刻な「緊急」です。WindowsやExcel、Exchangeなど幅広い製品が対象です。修正前に内容が知られていた欠陥も2件ありましたが、悪用は確認されていません。そのうち1件は社内の認証をつなぐ仕組みの欠陥で、Windows Updateとは別に更新が必要です。",
+      "why": "欠陥の数は月ごとに増え続けており、会社も個人もパソコンやサーバーをこまめに更新することが、これまで以上に大切です。",
+      "src": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIの「入り口」を開くか閉じるか",
+    "body": "GoogleはAIエージェントの中で他社のClaudeやOpenAIのモデルも選べるようにし、開かれた姿勢を打ち出しました。一方、MetaはWhatsAppで他社AIを締め出したとして、EUに続いて英国でも調査を受けています。AIを使う入り口を誰が押さえるかが、競争と規制の大きなテーマになっています。"
+  },
+  "calendar": [
+    {
+      "when": "12/10（木）",
+      "what": "Googleのスマートグラス、米国で出荷開始",
+      "co": "google"
+    },
+    {
+      "when": "12/16（水）",
+      "what": "Google検索データ共有ひな形の報告期限（米国時間12/15）",
+      "co": "google"
+    }
+  ]
+}
