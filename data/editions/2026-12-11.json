@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-11",
+  "label": "12月11日（金）号",
+  "coverage": "12月9日〜10日",
+  "minutes": 5,
+  "points": [
+    "Apple、EUの音楽配信めぐる18億ユーロ超の制裁金の取り消しを求め、裁判で反論",
+    "Amazon、持ち歩けるAlexa用の新しい機器を2027年から出す計画と報道",
+    "Meta、EU最高裁で敗訴。独占禁止の調査で求められた資料を出す必要",
+    "Googleのスマートグラスが米国で発売。iPhoneでも使える"
+  ],
+  "items": [
+    {
+      "co": "apple",
+      "headline": "Apple、EUの巨額制裁金に法廷で反論",
+      "body": "Appleは12月9日から、EUの一般裁判所で、欧州委員会が科した18億4,000万ユーロの制裁金の取り消しを求める審理に臨みました。委員会は、Spotifyなどの音楽配信アプリが「アプリの外で申し込めばもっと安い」と利用者に伝えることをAppleが禁じたのは不公正だと判断していました。Appleは「音楽アプリの配信を独立した市場とみなすのは無理がある」と主張し、制裁金の取り消しか減額を求めています。委員会とSpotifyは、利用者が高い料金を払わされたと反論しました。判決の時期はまだ決まっていません。",
+      "why": "アプリストアの手数料やルールのあり方は、世界中の利用者が払う料金に関わります。判決は今後の規制の目安になります。",
+      "src": "WinBuzzer",
+      "url": "https://winbuzzer.com/2026/12/10/apple-fights-1-84-billion-app-store-fine-in-eu-court-xcxwbn/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、持ち歩けるAlexa機器を27年から",
+      "body": "Bloombergによると、Amazonの機器部門を率いるパノス・パネイ氏は、家の外でも使える新しいAlexa用の機器を2027年から順に出していく考えを明らかにしました。ポケットに入る大きさの試作をいくつも試しているといい、スマホを作るかどうかは答えませんでした。新しいメガネ型の機器も検討中です。持ち歩くAlexaは、メールなどの個人情報も使い、自分から先回りして手伝う存在をめざします。将来はAmazonの衛星通信「Leo」に直接つながる可能性にも触れました。",
+      "why": "AIの助手を家の中から外へ連れ出す競争が始まっています。Meta、OpenAI、Appleも同じ方向の機器を準備中です。",
+      "src": "PYMNTS（Bloomberg報道を引用）",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、EU最高裁で敗訴　調査資料の提出求め認める",
+      "body": "EUの最高裁にあたる司法裁判所は12月10日、欧州委員会からの資料の提出要求に反対していたMetaの訴えを退けたと報じられました。委員会は独占禁止法の調査として、中古品などを売り買いする「Facebook Marketplace」や、Facebookのデータの扱いについて、Metaに社内資料を求めていました。判決は、委員会がこうした資料を求める権限を持つことを確認した形です。今回の判決で新たな罰金が決まったわけではありません。前日の別の裁判に続く敗訴です。",
+      "why": "欧州の当局が巨大ITの社内資料を深く調べられることが確認され、今後の調査や処分がやりやすくなるためです。",
+      "src": "ad-hoc-news（ロイター報道を引用）",
+      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/meta-platforms-stock-eu-court-upholds-antitrust-data-demands/70663257"
+    },
+    {
+      "co": "google",
+      "headline": "Googleのスマートグラス発売、iPhoneにも対応",
+      "body": "GoogleがSamsungなどと作ったAI搭載のスマートグラスが12月10日、米国で店頭やネットでの販売を始めました。Warby Parker版は395ドルから、Gentle Monster版は449ドルからです。画面はなく、カメラで周りを見たAI「Gemini」が、耳元のスピーカーで答えます。道案内、電話、音楽、70以上の言語の翻訳などができます。iPhone 13 Pro以降の一部のiPhoneでも使えますが、一部の機能はAndroid向けだけです。Appleより先に、iPhone利用者向けのメガネ型AIが登場した形です。",
+      "why": "スマホの次の「身につけるAI機器」の主役争いで、GoogleがAppleの利用者も取り込もうとしているためです。",
+      "src": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/10/googles-smart-glasses-arrive-for-iphone-owners-before-apples-own"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazonの衛星通信Leo、新ロケットで70回超の打ち上げ契約",
+      "body": "Amazonは12月10日、衛星インターネット「Amazon Leo」のために、米ベンチャーのRelativity Spaceと、新型ロケット「Terran R」で70回以上打ち上げる契約を結んだと発表しました。うち28回は確定です。このロケットでの最初の打ち上げは2028年の見込みです。Leoの衛星はすでに400基以上が宇宙にあり、1,000基以上を製造済みです。今後は大型の衛星で7,000基超に広げる計画で、最初のサービスは数週間以内に始めるとしています。",
+      "why": "衛星から直接ネットにつなぐ事業で、先行するスペースXのスターリンクを追う体制づくりが進んでいるためです。",
+      "src": "About Amazon",
+      "url": "https://aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
+    },
+    {
+      "co": "meta",
+      "headline": "MetaのAI代理人「Muse」、Messengerでも利用可能に",
+      "body": "Metaは12月9日、AIの代理人「Muse」を、FacebookとMessengerのチャットの中で使えるようにしました。別のアプリを入れなくても、友人との会話の中で呼び出せます。MuseはすでにInstagramのメッセージ機能やWhatsAppでも使えるようになっていました。Metaによると、これまでに1,000万人以上が使い、いちばん多い使い道は買い物だということです。同じ日にGoogleも小型のAI助手を出しており、会話アプリの中でAIを使わせる競争が激しくなっています。",
+      "why": "何十億人が毎日使うチャットにAIを組み込めることが、Metaの最大の強みです。買い物への活用は広告収入にもつながります。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+    },
+    {
+      "co": "google",
+      "headline": "ChromeのGemini、「スキル」作りが簡単に",
+      "body": "Googleは12月10日、パソコン版ブラウザ「Chrome」に入っているAI「Gemini」の新機能を配り始めました。よく使う頼みごとを「スキル」として保存する仕組みで、文章の見本やチェックリストなどのファイルを添付できるようになりました。チャットで説明するだけでスキルを作れるほか、場面に合えばGeminiが自動で使います。メール送信のような大事な操作の前には許可を求め、スキルに悪意ある仕掛けがないかを調べる機能も付きました。",
+      "why": "毎日使うブラウザでAIに仕事を任せる流れが強まっており、Chromeを持つGoogleの強みが生きる分野だからです。",
+      "src": "MacRumors",
+      "url": "https://macrumors.com/2026/12/10/chrome-gemini-improvements"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIの助手を「どこでも」使えるように",
+    "body": "Amazonは持ち歩けるAlexa機器を、Googleはメガネ型のAIとブラウザのAIを、MetaはチャットアプリのAIを広げています。家やパソコンの中だけでなく、外出先や会話の中でもAIが手伝う時代に向け、各社が入り口の取り合いを強めています。"
+  },
+  "calendar": [
+    {
+      "when": "12/16（水）",
+      "what": "Google検索データ共有ひな形の報告期限（米国時間12/15）",
+      "co": "google"
+    }
+  ]
+}
