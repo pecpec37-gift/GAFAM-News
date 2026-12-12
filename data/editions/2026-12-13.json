@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-13",
+  "label": "12月13日（日）号",
+  "coverage": "12月10日〜12日",
+  "minutes": 5,
+  "points": [
+    "Meta株が1週間で約10%上昇。AI代理人「Muse」のEU展開と証券会社の高評価が追い風に。",
+    "WhatsAppが他社のAI代理人を締め出し。米国などで12月14日から利用できなくなる。",
+    "Appleの家庭用ハブ「HomeView」がChatGPTやGeminiなど他社AIアプリに対応。",
+    "MSは個人向けCopilotの会話履歴を残すには12月31日までに新アプリへのサインインが必要と案内。"
+  ],
+  "items": [
+    {
+      "co": "meta",
+      "headline": "Meta株が週10%高、AI代理人Museが追い風",
+      "body": "Metaの株価が12月11日に約6%上がり、1週間では10%近い上昇となりました。同じ週、米国の代表的な株価指数S&P500は3%余り下がっていたので、Metaの強さが目立ちます。大手証券JPモルガンが、2027年のネット企業の有力銘柄の一つにMetaを選んだことが材料とされます。また、予約や手続きを代わりにこなすAI代理人アプリ「Muse」を12月7日にEUで公開したところ、iPhoneの無料アプリランキングで3日以内にEU27か国すべてで1位になりました。",
+      "why": "AIへの巨額投資が売上につながるのか、市場は注目してきました。Museの人気は、その答えの一つとして受け止められています。",
+      "src": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
+    },
+    {
+      "co": "meta",
+      "headline": "WhatsApp、他社AI代理人を14日から締め出し",
+      "body": "Metaは、メッセージアプリWhatsAppの上で動いていた他社のAI代理人「Instinct」を、米国など多くの国で12月14日（米国時間）以降使えなくします。Instinctは企業価値100億ドルと評価された新興企業のサービスで、連絡先に追加して頼むと予約や買い物をこなします。Metaは「何でもこなす汎用AIは企業向けの接続口を使えない」というルールを理由にしています。一方、EUなどでは利用が続きます。英国の競争当局は9日に調査を始めており、Metaが自社のMuseを有利にしていないかが焦点です。",
+      "why": "世界で広く使われるアプリの持ち主が、ライバルのAIを締め出せるのか。AI時代の競争ルールを占う試金石になります。",
+      "src": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/"
+    },
+    {
+      "co": "apple",
+      "headline": "AppleのHomeView、ChatGPTなど他社AIに対応",
+      "body": "Appleは12月10日、家庭用の画面付きハブ「HomeView」の新しいソフト（27.3）を配信しました。これにより、ChatGPT、Gemini、Claudeといった他社の会話型AIアプリが、HomeViewのホーム画面に表示されるようになります。HomeViewには専用のアプリストアがなく、iPhoneに入っているアプリを使う仕組みのため、iPhone側も最新のiOS 27.3にする必要があります。中身は車向けのCarPlay用アプリを画面に合わせたもので、機能はまだ簡単なものにとどまると伝えられています。",
+      "why": "自社のSiriだけでなく他社AIも家の中で使えるようにする動きです。AI機能で出遅れたAppleの戦略の変化を示しています。",
+      "src": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+    },
+    {
+      "co": "google",
+      "headline": "Google、新しい文字起こしAIをYouTubeに導入",
+      "body": "Googleは12月10日、音声を文字にするAI「Gemini Transcribe 1」と、会話をその場で文字にする「Transcribe Live 1」を発表しました。前者は93の言語に対応し、最長8時間の録音を扱え、話し手を最大8人まで聞き分けられます。8月に出した前のモデルより約30%速いとしています。YouTubeではすでに、ショート動画を含むすべての動画の自動字幕にこのAIが使われています。Geminiアプリや開発者向けサービスでも利用でき、料金は発表されていません。",
+      "why": "字幕や議事録など身近なところでAIの精度が上がります。世界最大の動画サイトを持つGoogleの強みが生きる分野です。",
+      "src": "iPhone in Canada",
+      "url": "https://iphoneincanada.ca/2026/12/11/gemini-transcribe-1-youtube-captions"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、インドでAI買い物係と輸出支援",
+      "body": "Amazonは12月10日、インドで開いた中小企業向けイベントで新しい取り組みを発表しました。商品知識と個人に合わせた提案を組み合わせたAI買い物アシスタント「Alexa for Shopping」をインドのサイトで始め、出品者の受注や価格管理を自動でこなすAIも用意します。インド国鉄と組み、鉄道を使った配送を約100都市から約200都市に広げます。2030年までにインドの衣料品輸出の1割を担う目標も掲げ、2026〜30年にインドへ480億ドルを投資する計画です。",
+      "why": "人口が世界最多のインドは、ネット通販の成長が見込める大市場です。AIと物流の両面で地盤を固める狙いがあります。",
+      "src": "YourStory",
+      "url": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS、個人向けCopilotは年内に新アプリへ移行を",
+      "body": "Microsoftは、個人向けAIアシスタント「Copilot」を作り直した新しいアプリに移しています。これまでの会話履歴や作った画像を引き継ぐには、2026年12月31日までに新しいCopilotアプリにサインインする必要があると案内しています。期限を過ぎると、残っていたデータは移せなくなります。対象はMicrosoftアカウントのほか、GoogleやAppleのアカウントで使っていた人です。会社や学校のアカウントは、アイコンや画面が少し変わるだけで、データの移動はありません。",
+      "why": "使っている人は期限までの手続きで大事な会話を守れます。MSが個人向けと仕事向けのAIを一つにまとめる流れの一部です。",
+      "src": "Notebookcheck",
+      "url": "https://notebookcheck.net/Microsoft-Copilot-Sign-in-by-December-31-to-keep-your-old-chats.1470600.0.html"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIの「入り口」を開くか閉じるか",
+    "body": "Appleは家庭用ハブを他社のAIアプリに開き、MetaはWhatsAppから他社のAI代理人を締め出しました。利用者がAIを使う入り口を持つ会社が、ライバルを招くか遠ざけるかで判断が分かれています。規制当局がどこまで口を出すかも、今後の大きな焦点です。"
+  },
+  "calendar": [
+    { "when": "12/15（火）", "what": "WhatsAppで他社AI代理人Instinctが米国などで利用終了（米国時間12/14）", "co": "meta" },
+    { "when": "12/16（水）", "what": "Google検索データ共有ひな形の報告期限（米国時間12/15）", "co": "google" },
+    { "when": "12/18（金）未明", "what": "NY市議会がAmazon配送規制の条例案を採決（米国時間12/17）", "co": "amazon" },
+    { "when": "12/20（日）", "what": "Amazon Leoの次の衛星、SpaceXのロケットで打ち上げ予定（米国時間12/19）", "co": "amazon" }
+  ],
+  "quiz": [
+    {
+      "q": "Metaが12月7日にEUで公開し、3日以内にEU27か国すべてで無料アプリ1位になったのは？",
+      "choices": ["写真共有アプリ「Threads」", "AI代理人アプリ「Muse」", "メガネ型端末の専用アプリ", "動画編集アプリ「Edits」"],
+      "answer": 1,
+      "exp": "記事によると、予約や手続きを代わりにこなすAI代理人アプリ「Muse」がEUで公開され、iPhoneの無料アプリランキングで3日以内に27か国すべてで1位になりました。この人気がMeta株の上昇の追い風とされています。"
+    },
+    {
+      "q": "AppleのHomeViewが新しいソフト27.3で対応したものは？",
+      "choices": ["専用のアプリストア", "Siriの完全な作り直し", "ChatGPTなど他社の会話型AIアプリ", "Android端末との連携"],
+      "answer": 2,
+      "exp": "HomeView 27.3では、ChatGPT、Gemini、Claudeといった他社の会話型AIアプリがホーム画面に表示されるようになりました。HomeViewには専用ストアがなく、iPhoneのアプリを使う仕組みなので、iPhoneもiOS 27.3にする必要があります。"
+    },
+    {
+      "q": "個人向けCopilotの会話履歴を引き継ぐため、MSが案内している期限は？",
+      "choices": ["2026年12月14日", "2026年12月21日", "2027年1月31日", "2026年12月31日"],
+      "answer": 3,
+      "exp": "Microsoftは、これまでの会話履歴や画像を新しいCopilotアプリに引き継ぐには2026年12月31日までにサインインが必要だと案内しています。期限を過ぎるとデータは移せなくなります。会社や学校のアカウントはデータの移動はありません。"
+    }
+  ]
+}
