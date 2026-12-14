@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-15",
+  "label": "12月15日（火）号",
+  "coverage": "12月13日〜14日",
+  "minutes": 5,
+  "points": [
+    "Googleが個人向けGeminiエージェントを米国などで無料公開、電話予約や買い物まで代行",
+    "MicrosoftのAzureで世界的な大規模障害、翌日には欧州でTeamsなども不調に",
+    "Instagram・WhatsAppなどMetaのアプリが世界で一時つながりにくく、Metaは攻撃ではないと説明",
+    "Appleが2027年にメガネ型端末など4種類のAI機器を出す計画と報道、腕時計の新機能は延期"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "Google、Geminiが電話予約や買い物まで代行",
+      "body": "Googleは14日、AIアシスタント「Gemini」を、用事を代わりにこなす「エージェント」として作り直し、提供を始めました。お店に電話して予約したり、買い物を最後まで済ませたりでき、Gmailやカレンダーとも連携して、予定の重なりや払い忘れの請求書も知らせます。アプリを閉じても作業を続けますが、送信や購入など大事な操作は利用者の承認が必要です。まず米国、カナダ、オーストラリア、韓国で無料で使え、他の国へは来年早々に広げる予定です。",
+      "why": "MetaのMuseやOpenAIの代理人AIとの競争が本格化。検索の会社が「代わりに動くAI」で主導権を守れるかが問われます。",
+      "src": "Parameter",
+      "url": "https://parameter.io/alphabet-googl-stock-gemini-agent-goes-live-with-calls-bookings-and-purchases"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Azureで世界的な障害、欧州ではTeamsも不調",
+      "body": "Microsoftのクラウド「Azure」で、日本時間14日未明から世界の数十の地域に及ぶ障害が起きました。データを保存する仕組みを管理するソフトが止まったのが原因で、Microsoftはサイバー攻撃の形跡はなく、最近のソフトや設定の変更が疑われるとしています。インドの航空会社にも影響が出ました。さらに同日夕方（米国時間）には、西ヨーロッパの通信の振り分け部分の不具合で、TeamsやOneDriveなどMicrosoft 365が使いにくくなりました。",
+      "why": "多くの企業や公共サービスがクラウドに頼っているため、1社の障害が航空や仕事の現場など社会全体に広がる危うさを改めて示しました。",
+      "src": "TalkEsport / TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+    },
+    {
+      "co": "meta",
+      "headline": "Instagramなど Meta のアプリが一時不調",
+      "body": "Instagram、WhatsApp、Facebook、Messengerが、米国時間13日深夜（日本時間14日昼ごろ）を中心に、世界でつながりにくくなりました。米国ではInstagramの不具合報告がピーク時で約3万4,000件にのぼり、英国やインドなどでも報告が相次ぎました。広告や企業向けの道具も影響を受けました。Metaの広報担当は、社内システムの技術的な問題が原因でサイバー攻撃ではないと説明して謝罪し、障害はその後解消しました。",
+      "why": "連絡や仕事にMetaのアプリを使う人は世界中にいます。AI代理人Museも同じアプリ上で動くため、安定性は一段と重要です。",
+      "src": "The Tech Hacker",
+      "url": "https://thetechhacker.com/news/meta-outage-instagram-whatsapp-down-december-14/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、27年にAI機器4種類を投入と報道",
+      "body": "Bloombergのマーク・ガーマン記者によると、Appleは2027年の数か月のうちに、4種類の新しいAI機器を出す計画です。周りの様子をSiriに伝えるカメラ付きのメガネ、カメラを積んだAirPods、画面が首を振る卓上ロボット、家の防犯用センサーの中心となる機器です。メガネは6月の開発者会議WWDCで発表されるとみられています。ただし開発でつまずいている製品もあり、AIの性能や需要には疑問も出ています。いずれも未確定の報道です。",
+      "why": "新しい種類の機器を短期間に4つも出すのはAppleとして異例。Metaなどが先行するAI機器の分野で巻き返しを狙います。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple Watchの会話要約機能、配信を延期",
+      "body": "Appleは、Apple Watchの新しい音声機能「Live Rewind」と「Siri Summary」を、正式版のwatchOS 27.3に入れず、新しい公開日も示さずに延期しました。周りの音声を振り返ったり要約したりする機能で、Appleは「改良し、意見に応える」と説明しています。録音の同意をめぐってプライバシーの疑問が出ており、米ニューハンプシャー州の当局が法律に合うか調べていると報じられています。試験版では引き続き使えます。",
+      "why": "身につける機器が周りの会話を記録するAIは、便利さとプライバシーのバランスが難しく、今後のAI機器にも影響しそうです。",
+      "src": "Apfelpatient",
+      "url": "https://www.apfelpatient.com/news/apple-postpones-live-rewind-siri-summary"
+    },
+    {
+      "co": "google",
+      "headline": "JPモルガン、来年の注目株にAlphabetなど",
+      "body": "米銀JPモルガンは、2027年のネット企業の最有力銘柄としてAlphabet、Meta、Amazonの3社を挙げました。これを受けて14日、Alphabet株は一時1.5%ほど上がりました。同行は、巨大クラウド6社が27年にデータセンターなどへ合計1兆7,000億ドル規模を投じると予想し、手元に残るお金（フリーキャッシュフロー）は来年を底に回復するとみています。Alphabetは今年、株価が市場全体より大きく出遅れていました。",
+      "why": "AIへの巨額投資がいつ利益に変わるかは、市場の最大の関心事です。大手銀行の見方は株価を動かします。※投資の推奨ではありません。",
+      "src": "Yahoo Finance（GuruFocus）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-1-53-175044613.html"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：便利なAIを支える「土台」の弱さ",
+    "body": "GoogleやMetaは、用事を代わりにこなすAIで競い合っています。一方で同じ週末、MicrosoftのクラウドとMetaのアプリで大きな障害が相次ぎました。AIに任せる仕事が増えるほど、それを動かすシステムが止まらないことの大切さも増しています。"
+  },
+  "calendar": [
+    {
+      "when": "12/16（水）",
+      "what": "Google検索データ共有ひな形の報告期限（米国時間12/15）",
+      "co": "google"
+    },
+    {
+      "when": "12/18（金）未明",
+      "what": "NY市議会がAmazon配送規制の条例案を採決（米国時間12/17）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/20（日）",
+      "what": "Amazon Leoの次の衛星、SpaceXのロケットで打ち上げ予定（米国時間12/19）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/22（火）",
+      "what": "Siri和解金の請求・離脱の期限（米国時間12/21）",
+      "co": "apple"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Googleの新しいGeminiエージェントで、送信や購入など大事な操作をする前に必要なことは？",
+      "choices": [
+        "有料プランへの加入",
+        "お店側の事前登録",
+        "利用者の承認",
+        "Googleの担当者の確認"
+      ],
+      "answer": 2,
+      "exp": "記事によると、Geminiエージェントは電話予約や買い物まで代わりにこなしますが、メッセージの送信や購入の確定など大事な操作は利用者が承認してから実行します。サービス自体は無料で提供されています。"
+    },
+    {
+      "q": "InstagramやWhatsAppがつながりにくくなった障害について、Metaは原因をどう説明した？",
+      "choices": [
+        "外部からのサイバー攻撃",
+        "社内システムの技術的な問題",
+        "海底ケーブルの切断",
+        "AI代理人Museの不具合"
+      ],
+      "answer": 1,
+      "exp": "Metaの広報担当は、社内システムの技術的な問題でサービスが乱れたと説明し、サイバー攻撃ではないと強調して謝罪しました。障害は米国時間13日深夜を中心に世界で起き、その後解消しています。"
+    },
+    {
+      "q": "報道によると、Appleのカメラ付きメガネはどこで発表されるとみられている？",
+      "choices": [
+        "1月の展示会CES",
+        "9月のiPhone発表会",
+        "年末商戦前の特別イベント",
+        "6月の開発者会議WWDC"
+      ],
+      "answer": 3,
+      "exp": "ガーマン記者の報道では、Appleは2027年にメガネなど4種類のAI機器を出す計画で、メガネは6月の開発者会議WWDCで発表されるとみられています。卓上ロボットを同じ場で先に見せることも検討中とされますが、未確定の報道です。"
+    }
+  ]
+}
