@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-16",
+  "label": "12月16日（水）号",
+  "coverage": "12月14日〜15日",
+  "minutes": 5,
+  "points": [
+    "米最高裁がApple Watch輸入禁止をめぐるAppleの上告を退けたが、改良版の販売は続く",
+    "Amazonが30分配達「Amazon Now」を全米300以上の街に拡大、NvidiaはAmazonにGPU代金の1年後払いを認めたと報道",
+    "Microsoftが更新しなかったGPU契約の設備を、Oracleが6.5時間で12%高く別の顧客に貸し出し",
+    "Metaが本を大量に買って裁断・読み取りしAI学習に使う計画が判明、GoogleはNYタイムズと記事のAI利用契約を拡大"
+  ],
+  "items": [
+    {
+      "co": "apple",
+      "headline": "Apple Watch輸入禁止、最高裁がAppleの上告退ける",
+      "body": "米最高裁は12月14日、血中酸素を測る機能をめぐるApple Watchの輸入禁止について、Appleの上告を受け付けないと決めました。理由は示されていません。争いのきっかけは医療機器メーカーMasimoの特許で、輸入禁止は2023年12月にさかのぼります。ただ、計測の処理をiPhone側に移した改良版は特許を侵害していないと今年4月に判断されており、販売は続きます。別の裁判ではMasimoへの約6.3億ドルの賠償が認められ、利息を含めると約8.2億ドルになります。Appleは控訴する方針です。",
+      "why": "店頭の製品に影響はないものの、長く続いた特許争いで最高裁はAppleの訴えを取り上げませんでした。賠償金をめぐる裁判の行方にも注目です。",
+      "src": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon、30分配達を全米300以上の街に拡大",
+      "body": "Amazonは12月15日、注文から約30分で届ける「Amazon Now」を、ロサンゼルスやシカゴなど米国18州の300を超える市や町に広げたと発表しました。5月に始めたサービスで、日用品やおもちゃ、化粧品、お酒などが対象です。料金はプライム会員が1回3.99ドル、会員でない人は13.99ドルです。年末までは多くの地域で、25ドル以上の注文なら配達料が無料になります。年末の買い物シーズンに、近くの店へ行く代わりに使ってもらう狙いです。",
+      "why": "「すぐ届く」競争は、スーパーや配達アプリとの戦いでもあります。全米に広がる倉庫と配送網を生かしたAmazonの攻勢が一段と強まっています。",
+      "src": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Nvidia、AmazonにGPU代金の1年後払いを認めたと報道",
+      "body": "英紙フィナンシャル・タイムズは、半導体大手NvidiaがAmazonに対し、最新のAI向け半導体（GPU）の代金を364日後に払えばよいという条件を認めたと報じました（未確定の報道）。Metaにも90日の支払い猶予を与えたとされます。Nvidiaはふだん納品後すぐに代金を受け取るため、異例の条件です。Amazonは8月にGPU200万個をまとめて購入し、2年かけてデータセンターに入れる計画です。Nvidiaのまだ受け取っていない代金は810億ドルに増え、1年前の2倍以上になっています。",
+      "why": "売り手が「後払い」まで認めて大口の客をつなぎとめていることになります。AIへの投資がどれほど過熱しているかを測る材料として注目されます。",
+      "src": "Bloomberg（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MSが手放したGPU、Oracleが即座に高値で再貸し出し",
+      "body": "米Oracleは12月14日の決算発表で、Microsoftが大型のGPU（AI向け半導体）の利用契約を更新しなかったことを認めました。共同CEOのマグワイク氏によると、この計算設備は3年前にMicrosoftが検索サービス「Bing」のために借りたものです。Oracleはこの設備を準備し直し、6.5時間のうちに別の顧客へ引き渡したと説明しました。料金はMicrosoftが払っていた額より12%高いといいます。新しい顧客の名前は明かしていません。",
+      "why": "Microsoftは古い世代の設備から手を引きつつありますが、それでも借り手がすぐに見つかるほど、AIの計算資源への需要が強いことを示しています。",
+      "src": "The Next Web",
+      "url": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、AI学習へ本を大量に裁断・読み取る計画",
+      "body": "出版社がMetaを著作権侵害で訴えている裁判で公開された資料から、「Project Vellum」という計画が明らかになりました。数百万冊の本を買い、背表紙を切り落としてページを読み取り、AIの学習に使うというものです。社員の間では、2週間で100万冊に最大8000万ドルを使う案も話し合われていました。海賊版で学習するのはだめでも、買った本なら問題ないと考えたとされます。実際にどこまで進んだかはわかっておらず、Metaは「公正な利用にあたる」と主張しています。",
+      "why": "AIの学習データをどう集めるかは、作家や出版社の権利とぶつかる大きな論点です。裁判の結果は、AI各社のデータの集め方に影響します。",
+      "src": "Engadget",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/"
+    },
+    {
+      "co": "google",
+      "headline": "NYタイムズ、GoogleのAIへの記事提供を拡大",
+      "body": "米紙ニューヨーク・タイムズは12月15日、Googleとの契約を広げ、自社の記事をGoogleのAI製品やサービスで使えるようにしたと発表しました。金額や期間は明らかにされていません。同紙がAI向けに記事の利用を認める契約は、Amazonに続いて2社目です。Googleによると、記事の提供に対価を払うニュース向けAIの取り組みには、すでに400を超える媒体が参加しています。AIが答えを作るときのもとになる記事を、正式な契約で使えるようにする動きです。",
+      "why": "AIと報道機関は著作権で対立することも多い中、お金を払って正式に使う形が広がっています。Metaの本の計画とは対照的な集め方です。",
+      "src": "GuruFocus",
+      "url": "https://www.gurufocus.com/news/9257532/alphabet-stocks-edge-higher-after-new-york-times-expands-google-ai-licensing-deal"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AIの「材料」の奪い合い",
+    "body": "AIを動かす計算設備では、NvidiaがAmazonやMetaに支払い猶予を与え、Microsoftが手放したGPUもすぐ高値で借り手がつきました。AIに学ばせる文章でも、Metaの本の大量読み取り計画やGoogleとNYタイムズの契約など、各社が集め方を競っています。"
+  },
+  "calendar": [
+    {
+      "when": "12/18（金）未明",
+      "what": "NY市議会がAmazon配送規制の条例案を採決（米国時間12/17）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/20（日）",
+      "what": "Amazon Leoの次の衛星、SpaceXのロケットで打ち上げ予定（米国時間12/19）",
+      "co": "amazon"
+    },
+    {
+      "when": "12/22（火）",
+      "what": "Siri和解金の請求・離脱の期限（米国時間12/21）",
+      "co": "apple"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "米最高裁がAppleの上告を退けたあと、Apple Watchの販売はどうなる？",
+      "choices": [
+        "全モデルが米国で販売停止",
+        "改良版の販売は続く",
+        "来年まで販売を中断する",
+        "血中酸素機能を元に戻して販売"
+      ],
+      "answer": 1,
+      "exp": "計測の処理をiPhone側に移した改良版は、今年4月に特許を侵害していないと判断されています。そのため最高裁が上告を退けても、改良版の販売は続きます。"
+    },
+    {
+      "q": "Amazonが全米300以上の街に広げた「Amazon Now」はどんなサービス？",
+      "choices": [
+        "ドローンで1時間以内に届ける",
+        "翌朝までに届ける定期便",
+        "注文から約30分で届ける",
+        "店頭での受け取り専用"
+      ],
+      "answer": 2,
+      "exp": "Amazon Nowは注文から約30分で日用品やおもちゃなどを届けるサービスです。プライム会員は1回3.99ドルで、年末までは25ドル以上の注文なら多くの地域で無料になります。"
+    },
+    {
+      "q": "Microsoftが更新しなかったGPU契約の設備について、Oracleはどう説明した？",
+      "choices": [
+        "使わずに止めたままにしている",
+        "Microsoftと安い料金で再契約した",
+        "古いため処分することにした",
+        "別の顧客に12%高い料金で貸した"
+      ],
+      "answer": 3,
+      "exp": "Oracleは決算発表で、Microsoftが検索サービスBing向けに借りていた設備を、6.5時間のうちに別の顧客へ引き渡し、料金はMicrosoftの支払いより12%高いと説明しました。"
+    }
+  ]
+}
