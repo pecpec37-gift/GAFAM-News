@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "label": "12月17日（木）号",
+  "coverage": "12月15日〜16日",
+  "minutes": 5,
+  "points": [
+    "Google、子ども向けAIの扱いで米FTCに10億ドル払う和解",
+    "Apple、新しいSiriの高度な質問を1日20回までに制限と報道",
+    "Meta、米国の10代向けに「休憩のすすめ」などの機能を開始",
+    "Copilotの企業向け週間利用者が8,000万人を突破"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "Google、子どもとAIの問題で10億ドルの和解",
+      "body": "Googleの親会社Alphabetが、米連邦取引委員会（FTC、消費者を守る役所）と過去最大となる10億ドルの和解に合意しました。FTCは、子どもが使うGoogle検索にAIのGeminiを組み込み、親がオフにできないようにしていたことや、親の同意を取らなかったことなどを問題にしていました。Googleは13歳未満の子どもにAIなしの検索を選べるようにし、Geminiで集めたデータを消し、保護者向けの管理機能を加えることなどを約束しました。",
+      "why": "AIを子どもにどう届けるかに、国が大きな金額で線を引きました。ほかのAI企業の子ども対策にも影響しそうです。",
+      "src": "GuruFocus",
+      "url": "https://gurufocus.com/news/9260128/alphabet-googl-agrees-to-record-1b-ftc-settlement-over-gemini-ai-access-for-children"
+    },
+    {
+      "co": "apple",
+      "headline": "新しいSiri、高度な質問は1日20回までと報道",
+      "body": "米CNBCの報道によると、12月14日に配信されたiOS 27.3の新しいSiriで、Appleのサーバーを使う高度なAIの依頼が1端末あたり1日20回までに制限されています。試験版では320回でした。タイマーや簡単なメッセージなど端末の中で済む操作は無制限です。上限に達すると、真夜中のリセットを待つか、iCloud+の上位プランに変えるよう案内が出ます。上位プランほど回数が増える仕組みで、AppleはAI専用の有料プランは作っていません。",
+      "why": "AIを動かすサーバー代は高く、無料でどこまで使わせるかは各社の悩みです。Appleはストレージ料金と組み合わせる道を選びました。",
+      "src": "MacDailyNews（CNBC報道を引用）",
+      "url": "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、米国の10代に「休憩のすすめ」機能を開始",
+      "body": "ロイターによると、MetaはInstagramとFacebookで、米国の10代向けに新しい安全機能を出し始めました。15分続けて使うと休憩をすすめる通知が出るほか、保護者が子どものフィードを、おすすめ順ではなくフォローした人の投稿の時系列に切り替えられます。これは、アプリが子どもを依存させるよう作られていると訴えた多くの州と8月に結んだ和解の一部です。2月には1日2時間の利用上限や、夜間にアプリを止めるモードなども加わる予定です。",
+      "why": "SNSの「使いすぎ」対策が、自主的な取り組みから州との約束に変わりました。第三者がきちんと守られているか確認する仕組みもあります。",
+      "src": "MarketScreener（ロイター）",
+      "url": "https://www.marketscreener.com/news/meta-launches-teen-safety-controls-for-instagram-facebook-in-us-ce7850dcd98ff62c"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Copilotの企業向け週間利用者、8,000万人超え",
+      "body": "ブルームバーグの報道によると、Microsoftの仕事向けAI助手Copilotを1週間に使う企業の利用者が、無料と有料の合計で8,000万人を超え、1年前の2倍以上になりました。消費者向けの旧版から新しい統合版へ移った人は1億7,000万人にのぼるといいます。一方で、MicrosoftのOffice製品を使う企業の利用者は4億5,000万人以上いて、まだ全員に広がったわけではありません。",
+      "why": "AIにかけた巨額の投資が本当に使われているかを示す数字です。仕事のAIをめぐる競争の目安になります。",
+      "src": "PYMNTS（ブルームバーグ報道を引用）",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-doubles-commercial-copilot-users-as-enterprise-ai-battle-heats-up/"
+    },
+    {
+      "co": "amazon",
+      "headline": "NY市議会、Amazon配送の規制案を17日に採決",
+      "body": "ニューヨーク市議会は米国時間12月17日、「配送保護法」と呼ばれる条例案を採決する予定です。Amazonが最後の配達を下請けの配送会社に任せている仕組みを見直させる内容です。Amazonは、成立すれば1注文あたり最大5ドル高くなるおそれがあると訴え、アプリでも利用者に警告を出しました。これに対し議会側は、大げさな見積もりだと反論しています。",
+      "why": "世界最大級の都市で配達の仕組みが変われば、ほかの都市に広がる可能性もあります。結果は日本時間18日に出る見通しです。",
+      "src": "Rolling Out",
+      "url": "https://rollingout.com/2026/12/16/amazon-nyc-delivery-protection-act-vote/"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、LGと作るスマートホーム機器を発売",
+      "body": "Appleは12月16日、LGエレクトロニクスなどと組んだ家庭用の機器シリーズ「Apple Home Collection」を米国の店頭とネットで発売しました。温度を調整するサーモスタット、玄関のビデオドアホン、屋外の防犯カメラ、スマートな鍵の4種類で、11月に出た画面付きスピーカー「HomeView」とつながります。もう1社のシュナイダーエレクトリック製のサーモスタットは2027年はじめに遅れる見込みです。",
+      "why": "Appleが他社と組んで「家」の機器をそろえ始めました。iPhoneを中心にした生活の囲い込みが家の中にも広がります。",
+      "src": "MacDailyNews",
+      "url": "https://macdailynews.com/2026/12/16/apple-home-collection-launches-in-stores-today-with-lg-hardware-while-schneider-electric-devices-slip-to-2027/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：子どものネット安全",
+    "body": "GoogleはAI検索の子ども向けの扱いで国と和解し、Metaは州との約束にもとづいて10代の使いすぎ対策を始めました。AIやSNSを子どもにどう使わせるかについて、企業任せではなく国や州が具体的なルールを決める流れが強まっています。"
+  },
+  "calendar": [
+    { "when": "12/18（金）未明", "what": "NY市議会がAmazon配送規制の条例案を採決（米国時間12/17）", "co": "amazon" },
+    { "when": "12/20（日）", "what": "Amazon Leoの次の衛星、SpaceXのロケットで打ち上げ予定（米国時間12/19）", "co": "amazon" },
+    { "when": "12/22（火）", "what": "Siri和解金の請求・離脱の期限（米国時間12/21）", "co": "apple" }
+  ],
+  "quiz": [
+    {
+      "q": "GoogleがFTCとの和解で約束したことはどれ？",
+      "choices": ["Geminiの提供を全面停止", "13歳未満にAIなし検索を用意", "検索広告を子どもに表示しない", "保護者にGemini料金を返金"],
+      "answer": 1,
+      "exp": "記事によると、Googleは13歳未満の子どもがAIなしの検索を選べるようにし、Geminiで集めたデータの削除や保護者向け管理機能の追加を約束しました。Geminiの全面停止や返金は記事にありません。"
+    },
+    {
+      "q": "報道によると、新しいSiriの高度なAIの依頼を増やすにはどうする？",
+      "choices": ["AI専用の有料プランに入る", "iPhoneを新機種に替える", "Apple Watchとつなぐ", "iCloud+の上位プランに変える"],
+      "answer": 3,
+      "exp": "上限の1日20回に達すると、真夜中のリセットを待つかiCloud+の上位プランに変えるよう案内が出ます。上位プランほど回数が増える仕組みで、AppleはAI専用の有料プランは作っていないと記事は伝えています。"
+    },
+    {
+      "q": "Metaが米国の10代向けに始めた機能はどれ？",
+      "choices": ["15分続けると休憩をすすめる通知", "投稿に年齢確認を必須にする", "夜間に全SNSを自動で止める", "フォロワー数を非公開にする"],
+      "answer": 0,
+      "exp": "Metaは15分続けて使うと休憩をすすめる通知や、保護者がフィードを時系列に切り替えられる機能を始めました。夜間にアプリを止めるモードは2月に加わる予定で、今回始まったものではありません。"
+    }
+  ]
+}
