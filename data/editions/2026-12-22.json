@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-22",
+  "label": "12月22日（火）号",
+  "coverage": "12月18日〜21日",
+  "minutes": 5,
+  "points": [
+    "Amazon、外部のAI助手「Instinct」に自社の買い物AIを開放",
+    "英国の高等法院、ネット安全法の手数料と罰金をめぐるMetaの訴えを退ける",
+    "MSのナデラCEO「AI時代の防御費用が世界への“永久税”になる」と警告",
+    "Apple、OpenAIの「企業秘密を盗まれた」との反訴を退けるよう裁判所に求める"
+  ],
+  "items": [
+    {
+      "co": "amazon",
+      "headline": "Amazon、外部AI「Instinct」に買い物機能を開放",
+      "body": "Amazonは12月21日、AI助手の新興企業Instinctと組み、米国でメッセージアプリ上の新しい買い物の仕組みを始めました。利用者がInstinctに相談すると、Amazonの買い物AI「Alexa for Shopping」とAI同士で会話し、Amazonの商品から候補を選びます。アカウントの連携は不要で、購入はリンク先のAmazonのアプリやサイトで行います。AmazonはこれまでMetaのAI代理人「Muse」などを締め出しており、今回は自社のAIを通す形でだけ外部AIを受け入れた形です。",
+      "why": "AIが人の代わりに買い物をする時代に、Amazonは「自社のAIを窓口にする」条件で外部と組む方針をはっきり示しました。",
+      "src": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    },
+    {
+      "co": "meta",
+      "headline": "英高裁、ネット安全法をめぐるMetaの訴えを退ける",
+      "body": "英国の高等法院は12月18日、英国の通信規制当局Ofcomの手数料と罰金の決め方に対するMetaの訴えを退けました。英国の「オンライン安全法」では、罰金の上限を世界全体の売上高の10％か1,800万ポンドの高い方とし、手数料も世界の売上高をもとに計算します。裁判所は、この仕組みは法律の範囲内で不合理ではないと判断しました。Metaは「残念だ」としつつ、Ofcomとは引き続き協力すると述べています。Ofcomにとっては2か月で2度目のMetaへの勝訴です。",
+      "why": "英国だけでなく世界の売上をもとに罰金が決まるため、違反した場合の負担は非常に大きくなり得ます。各国の規制強化の流れを象徴します。",
+      "src": "The Next Web",
+      "url": "https://thenextweb.com/news/meta-ofcom-ruling-online-safety-act-fines-worldwide-revenue"
+    },
+    {
+      "co": "microsoft",
+      "headline": "ナデラCEO「AIの防御費用は“永久税”」と警告",
+      "body": "Microsoftのサティア・ナデラCEOは12月20日、X（旧ツイッター）への投稿で、強力なAIが出るたびに企業が守りのために出費を重ねる状況を「世界への永久税」と表現し、改善を訴えました。提案は、AI開発者が最も危険な能力の広がりを抑えること、守る側に最新AIを早く使わせること、システムを攻撃されにくく素早く対応できるものにすることなどです。MSは重要製品の次世代暗号への切り替えを2027年末へ2年前倒しする方針も示しています。",
+      "why": "AIは攻撃にも防御にも使えます。守る側の負担を誰がどう減らすかは、AIを作る会社の責任や、企業と社会全体のコストに直結する問題です。",
+      "src": "Benzinga（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-compared-ai-labs-041327214.html"
+    },
+    {
+      "co": "apple",
+      "headline": "Apple、OpenAIの反訴を退けるよう裁判所に要求",
+      "body": "Appleは12月18日、カリフォルニア州の連邦地裁に、OpenAIからの反訴をすべて退けるよう求める書面を出しました。もともとAppleが「元社員を通じて企業秘密を盗まれた」としてOpenAIを訴え、OpenAIは11月27日に「Appleも同じことをした」と反訴していました。Appleは、反訴はあいまいな不満の寄せ集めで、自社の不正から目をそらすためのものだと主張しています。この申し立ての審理は2027年2月25日、本格的な裁判は7月に予定されています。",
+      "why": "かつて提携したAppleとOpenAIが法廷で争う構図です。AI人材の引き抜きと技術流出をめぐる争いが激しさを増しています。",
+      "src": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/21/apple-to-court-openais-trade-secret-theft-claims-are-weak-and-a-distraction"
+    },
+    {
+      "co": "google",
+      "headline": "Alphabet株が約4％上昇、新AIの評価が追い風",
+      "body": "Alphabetの株価は12月21日（月）の取引開始前に約4％上がりました。理由として、先週金曜に発表した新しいAI「Gemini Helium」が挙げられています。Googleによると、前のモデルと比べてプログラミング作業の費用を2〜3割減らせ、利用料金は据え置きです。株価は10月の決算後にAI投資の膨らみが嫌われて下落し、12月16日には過去1年の最安値をつけていました。ナスダック100指数の入れ替えに伴う売買も影響したとみられています。",
+      "why": "AIへの巨額投資が実を結ぶのか、市場は新モデルの性能と費用対効果を注視しています。評価次第で株価が上下に大きく動く局面が続いています。",
+      "src": "TipRanks",
+      "url": "https://www.tipranks.com/news/why-is-google-stock-rising-in-premarket-trading-today-december-21"
+    },
+    {
+      "co": "apple",
+      "headline": "iPhoneなどに「27.3.1」更新、早めの適用を",
+      "body": "Appleは12月21日、iPhone向けのiOS、Mac向けのmacOSなど主要なソフトを「27.3.1」に更新しました。12月14日のiOS 27.3から1週間での配信で、今年最後の更新になるとみられています。古い機種向けにもiOS 26.7.5や18.7.13などを出しました。こうした小さな更新は、新機能ではなく安全面の修正や不具合の解消が中心です。iPhoneでは「設定」→「一般」→「ソフトウェアアップデート」から入れられます。",
+      "why": "安全面の修正は、放置すると弱点を攻撃に狙われる恐れがあります。古い機種も対象なので、年末年始の前に更新しておくと安心です。",
+      "src": "AppleInsider",
+      "url": "https://appleinsider.com/articles/26/12/21/apple-releases-incremental-updates-for-ios-2731-macos-2731"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：年末も続く法廷と規制の攻防",
+    "body": "Metaは英国の規制当局との裁判で敗れ、AppleはOpenAIと企業秘密をめぐって争っています。AIの急成長とともに、各社はルールづくりや技術の囲い込みをめぐる法廷闘争を年をまたいで抱えることになりそうです。"
+  },
+  "calendar": [
+    {
+      "when": "12/23（水）",
+      "what": "Epic訴訟で、Appleが記録開示の要求に反論する期限（米国時間12/22）",
+      "co": "apple"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Amazonが12月21日に始めた、AI助手Instinctとの新しい仕組みで正しいのは？",
+      "choices": [
+        "Instinct内で支払いまで完結する",
+        "Amazonのアカウント連携が必須",
+        "購入はAmazonのアプリやサイトで行う",
+        "MetaのMuseも同時に受け入れた"
+      ],
+      "answer": 2,
+      "exp": "InstinctはAmazonの買い物AI「Alexa for Shopping」と会話して商品を選びますが、購入はリンク先のAmazonのアプリやサイトで行います。アカウント連携は不要で、Metaの「Muse」はこれまで締め出されています。"
+    },
+    {
+      "q": "英国の高等法院がMetaの訴えを退けた件で、罰金の上限は何をもとに決まる？",
+      "choices": [
+        "世界全体の売上高",
+        "英国内の売上高だけ",
+        "英国の利用者の人数",
+        "広告の掲載件数"
+      ],
+      "answer": 0,
+      "exp": "英国のオンライン安全法では、罰金の上限は世界全体の売上高の10％か1,800万ポンドの高い方です。手数料も世界の売上高をもとに計算され、裁判所はこの仕組みを不合理ではないと判断しました。"
+    },
+    {
+      "q": "MicrosoftのナデラCEOが「世界への永久税」と表現したものは？",
+      "choices": [
+        "AIの利用料金の値上げ",
+        "強いAIが出るたびに増える防御費用",
+        "各国のデジタルサービス税",
+        "データセンターの電気代"
+      ],
+      "answer": 1,
+      "exp": "ナデラCEOはXへの投稿で、強力なAIが出るたびに企業が守りのために出費を重ねる状況を「永久税」と呼びました。そのうえで、守る側に最新AIを早く使わせることなどを提案しています。"
+    }
+  ]
+}
