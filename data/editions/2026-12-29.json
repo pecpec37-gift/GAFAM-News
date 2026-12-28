@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "label": "12月29日（火）号",
+  "coverage": "12月23日〜28日",
+  "minutes": 5,
+  "points": [
+    "Microsoft、AIエージェントをWindowsの「新しい利用者」として囲い込む仕組みを説明",
+    "Amazonと米FTCの独禁法裁判、3月29日開始に向け争点の絞り込みが激化",
+    "Alphabet株は今年約10％安。広告の伸び鈍化とAIへの巨額投資が重し",
+    "iPhone 18は「3月10日」と報道（未確定）。Meta株は投資負担を意識し小幅安"
+  ],
+  "items": [
+    {
+      "co": "microsoft",
+      "headline": "Windows、AIエージェントを「囲い」で管理",
+      "body": "MicrosoftのWindows責任者は、Windowsはもともと人とアプリのために作られたが、AIエージェント（人の代わりに作業するAI）が新しい利用者になりつつあると話しました。エージェントは何時間も動き、自分でプログラムを書いて実行することもあります。そこで同社は、エージェントが触れるファイルや通信先を管理者が決め、Windowsがそれを守らせる「実行コンテナ」という仕組みを10月から提供しています。中身は公開されており、OpenAIやMetaも使っていると報じられています。",
+      "why": "AIが勝手にファイルを消すような事故も起きています。AIに仕事を任せる時代に、パソコンの安全をどう守るかの基本設計になります。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon対FTC裁判、3月開始へ前哨戦",
+      "body": "米連邦取引委員会（FTC）がAmazonを独占禁止法違反で訴えた裁判は、2027年3月29日にシアトルで始まる予定です。FTC側は、他のサイトで安く売る出品者を目立つ「カートに入れる」枠から外すAmazonのやり方は買い物客ではなく自社を守るものだとして、Amazonの「お客の信頼を守るため」という言い分を退けるよう求めました。一方のAmazonは、Prime（有料会員）に関する訴えなどを裁判の前に取り下げるよう裁判官に求めています。",
+      "why": "結果しだいで、ネット通販の値段の付け方や出品者のルールが変わる可能性があります。世界最大級の通販の仕組みが問われます。",
+      "src": "GeekWire",
+      "url": "https://geekwire.com/2026/ftc-asks-judge-to-throw-out-amazons-customer-trust-defense-before-antitrust-trial"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MSのCopilot、他社AIを使い分け",
+      "body": "MicrosoftでCopilot（AIアシスタント）を担当するチャールズ・ラマンナ氏は、Copilotが今はOpenAIのGPT、AnthropicのClaude、xAIのGrokなど複数の会社のAIを使い分けていると語りました。たとえばスライド作りはClaude、画像作りはOpenAIのAIが担当します。仕事向け機能「Copilot Cowork」の選べるAIの一覧には、Claudeが5種類並ぶ一方、Microsoft自社のAIは入っていないと報じられています。同氏は以前、自社のAIがないことを嘆いていました。",
+      "why": "自前のAIにこだわらず、得意な他社AIを組み合わせる戦略です。AIの主役争いが、作る会社と使う会社に分かれつつあります。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/28/it-stinks-that-we-dont-have-our-own-model-a-top-microsoft-exec-once-thought-and-now-copilot-cowork-has-five-claude-models-and-none-of-microsofts/"
+    },
+    {
+      "co": "google",
+      "headline": "Alphabet株、今年は約10％安で年末へ",
+      "body": "Googleの親会社Alphabetの株価は、年の半ばには30％近く上がっていましたが、年末時点では今年約10％下がっています。理由として、Google検索とYouTubeの広告の伸びがそれぞれ12％、9％とふだんより鈍かったことや、検索のAIモードは広告収入を生みにくいとの見方が挙げられています。さらにデータセンターへの投資は今年約2,000億ドルと巨額です。一方で、クラウド事業は大きく伸びています。",
+      "why": "AIが検索の稼ぎ方を変えるかもしれない、という不安が株価に表れています。来年はAI投資の回収が見えるかが焦点です。",
+      "src": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/28/alphabet-is-down-10-in-2026-is-it-a-buy-for-2027/"
+    },
+    {
+      "co": "apple",
+      "headline": "iPhone 18は「3月10日」と報道（未確定）",
+      "body": "Appleの情報に詳しいとされるX（旧Twitter）の投稿者が、iPhone 18が「3月10日に届く」と書き込みました。来年は6機種のiPhoneを出し、うち3機種を3月末までに出すという以前の報道とも合います。ただし「届く」が発表なのか発売なのかははっきりしません。また、メモリーの値上がりで組み立て開始が1月にずれたという別の報道もあり、3月は厳しいとの見方もあります。Appleは何も発表していません。",
+      "why": "iPhoneの発売時期が秋から春に分かれれば、Appleの売上の季節の波が変わります。正式な招待状が出るまでは噂の段階です。",
+      "src": "Android Headlines",
+      "url": "https://androidheadlines.com/2026/12/iphone-18-release-date-march-10-2027-rumor.html"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta株、投資負担を意識し小幅安",
+      "body": "Metaの株価は12月28日のニューヨーク市場で約1％下がり、729.64ドルで取引を終えました。報道によると、Metaがデータセンターなどの設備や開発に1,040億ドルを充てる計画に対し、投資家が「これだけ使って将来の利益は大丈夫か」と見極めようとしていることが背景です。金利や景気の先行き、株価の割高感への心配も重なりました。ただ、Meta株はこの1か月で2割余り上がっており、上昇のあとの一服という面もあります。",
+      "why": "MetaもGoogleと同じく、AIのための巨額投資が株価を左右しています。投資が利益に結びつくかを市場がじっと見ています。",
+      "src": "JKN",
+      "url": "https://news.jkn.co.kr/editions/english/post/1205041"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：AI投資の「重さ」",
+    "body": "AlphabetもMetaも、AIのためのデータセンターに巨額のお金を使っており、その負担が株価の重しになっています。一方Microsoftは自前のAIにこだわらず他社のAIを組み合わせる道を選んでいます。2027年は、各社の投資が本当に稼ぎにつながるかが問われる年になりそうです。"
+  },
+  "calendar": [
+    {
+      "when": "1/1（金）",
+      "what": "アラバマ州アプリ年齢確認法の当初の施行予定日（延期の見通し）",
+      "co": "apple"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "MicrosoftがWindowsで提供する「実行コンテナ」は、AIエージェントに対して何をする仕組み？",
+      "choices": [
+        "触れるファイルや通信先を制限する",
+        "AIの答えが正しいか採点する",
+        "AIの利用料金を割り引く",
+        "AIを自動で最新版に更新する"
+      ],
+      "answer": 0,
+      "exp": "記事によると、実行コンテナは、エージェントが触れるファイルや通信先を管理者が決め、Windowsがそれを守らせる仕組みです。AIが勝手に動き回って事故を起こさないよう「囲い」に入れる考え方です。"
+    },
+    {
+      "q": "FTCがAmazonを訴えた独占禁止法の裁判は、いつ始まる予定？",
+      "choices": [
+        "2027年1月18日",
+        "2027年2月4日",
+        "2027年3月29日",
+        "2027年3月10日"
+      ],
+      "answer": 2,
+      "exp": "裁判は2027年3月29日にシアトルで始まる予定です。開始を前に、FTCはAmazonの「お客の信頼を守るため」という言い分を退けるよう求め、AmazonはPrimeに関する訴えなどの取り下げを求めています。"
+    },
+    {
+      "q": "iPhone 18が「3月10日」とする話は、どんな位置づけ？",
+      "choices": [
+        "Appleが正式に発表した日程",
+        "X投稿者による未確定の噂",
+        "携帯会社が公表した発売日",
+        "米政府が承認した出荷日"
+      ],
+      "answer": 1,
+      "exp": "3月10日という日付は、Appleの情報に詳しいとされるXの投稿者の書き込みで、Appleは何も発表していません。「届く」が発表か発売かも不明で、組み立てが遅れたとの報道もあるため、まだ噂の段階です。"
+    }
+  ]
+}
