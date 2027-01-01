@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-02",
+  "label": "1月2日（土）号",
+  "coverage": "12月30日〜1月1日",
+  "minutes": 5,
+  "points": [
+    "ニューヨーク州のAI安全法が1月1日に施行。Googleなど大手は重大な事故を72時間以内に報告する義務",
+    "Appleの2027年最初の新製品は、2〜3月のiPhone 18やMacBookなどと報道（未確定）",
+    "Amazonの広告、1月1日から「画面に出た時点」で表示回数を数える方式に",
+    "Microsoftの幹部「Word・Excelはなくならない」。AIを前提にした新しい対抗ソフトに反論"
+  ],
+  "items": [
+    {
+      "co": "google",
+      "headline": "NY州のAI安全法が施行、Googleも対象",
+      "body": "米ニューヨーク州で、とても大きなAIを作る会社に安全対策を求める「RAISE法」が1月1日に施行されました。年間の売上高が5億ドルを超える開発会社は、安全対策の方針を公開しなければなりません。また、AIが原因の重大な事故が起きたときは72時間以内に州へ報告する必要があり、命にかかわる危険が迫っているときは24時間以内の連絡が求められます。違反すると最初は最大100万ドル、その後は最大300万ドルの罰金です。Googleのほか、Meta、Microsoftなども州への登録を済ませたとされます。",
+      "why": "AIの安全を法律で見張る動きが州レベルで広がっています。大手は州ごとにちがうルールへの対応を迫られ、手間と費用が増えます。",
+      "src": "Mcgoo Magazine",
+      "url": "https://mcgoo.com.au/new-york-raise-act-72-hour-ai-incident-reports-start-january-1-2027"
+    },
+    {
+      "co": "apple",
+      "headline": "2027年最初の新製品はiPhone 18など（報道）",
+      "body": "米ブルームバーグの記者によると、Appleは2月か3月ごろに、iPhone 18、安いiPhone 18e、入門向けのiPad、MacBook Neo、MacBook Airの新型を出す見通しです。iPhone Air 2や新しいiPad Air、iPad Proは生産が遅れていて、3月末か4月になる可能性があるといいます。Appleは2026年秋、高級なPro機と折りたたみ機だけを出し、ふつうのiPhone 18は出しませんでした。2007年から毎年続いた「ふつうのiPhoneの新型」が途切れたことになります。いずれもApple未発表の報道です。",
+      "why": "高級機は秋、ふつうの機種は春という「発売の二段構え」が定着しそうです。買いかえの時期を考えるヒントになります。",
+      "src": "MacRumors",
+      "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/"
+    },
+    {
+      "co": "amazon",
+      "headline": "Amazon広告、表示回数の数え方を変更",
+      "body": "Amazonは1月1日から、通販サイトに出すディスプレイ広告の「表示回数」の数え方を変えました。これまでは広告の読み込みが始まった時点で1回と数えていましたが、今後は実際に買い物客の画面に映った時点で数えます。Amazonは、数字上の表示回数が平均で約63％減ると見込んでいます。配信そのものは変わらないため、1,000回表示あたりの広告料やクリック率は見かけ上高くなります。年末で一部の無料分析が終わるなど、広告の報告の仕組みも1月に次々と切りかわります。",
+      "why": "広告を出す企業は、去年と今年の数字を単純に比べられなくなります。Amazonの広告事業の見え方にも影響します。",
+      "src": "PPC Land",
+      "url": "https://ppc.land/january-2027-the-month-amazons-ad-numbers-will-stop-matching-2026/"
+    },
+    {
+      "co": "microsoft",
+      "headline": "MS幹部「Word・Excelはなくならない」",
+      "body": "MicrosoftでOfficeを担当するスミット・チョーハン氏が米メディアの取材に答え、Word、Excel、PowerPointをやめる計画はないと話しました。AnthropicやOpenAI、Amazonは、AIが中心となる新しい文書・表計算ソフトを次々に出しています。チョーハン氏は、ライバルは「仕事をAIの中に持ちこむ」のに対し、自社は「仕事の中にAIを持ちこむ」と違いを説明しました。一方、別の幹部は、PowerPointの資料作りにAnthropicのAIを使っているとも明かしました。",
+      "why": "会社の仕事に欠かせないOfficeが、AI時代にも主役でいられるか。Microsoftの大きな収入源をめぐる争いです。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/12/31/microsofts-office-boss-calls-ai-native-rivals-toys-as-claude-and-chatgpt-come-for-word-and-excel-and-says-office-apps-dont-go-anywhere/"
+    },
+    {
+      "co": "meta",
+      "headline": "Meta、新年から10代向けの安全策を展開",
+      "body": "米アラバマ州で、子どものアプリ利用を守る法律が1月1日に施行されました。アプリストアやアプリの開発者に、休憩をうながす通知などの安全策を求め、親が子どもの利用を確認しやすくする狙いです。ただ州の司法長官は、年齢確認のルールが決まるまで取りしまらないとしており、それは7月以降の見通しです。別にMetaは、全米52の州などの司法長官との和解にもとづき、Facebook、Instagram、Threadsで使う時間の制限や「いいね」数を消すといった安全策を進めています。",
+      "why": "子どものSNS利用を守るルールが州ごとに増えています。Metaの主力アプリの使われ方が変わる可能性があります。",
+      "src": "Alabama Public Radio（AP）",
+      "url": "https://www.apr.org/news/2027-01-01/alabama-law-limiting-youngsters-access-to-social-media-goes-into-effect"
+    },
+    {
+      "co": "amazon",
+      "headline": "衛星ネット「Leo」、1月7日に24基打ち上げ",
+      "body": "Amazonの衛星インターネット「Leo」の衛星24基が、米国時間1月7日夕方にSpaceXのロケット「ファルコン9」で打ち上げられる予定です。SpaceXのロケットを使う13回のうち5回目です。Leoの衛星は、2025年4月からの16回の打ち上げで456基が宇宙に上がっており、成功すれば480基になります。まだサービスは始まっておらず、Amazonは最初のサービス開始に向けて準備中としています。米当局からは2029年7月までに3,232基を上げるよう求められています。",
+      "why": "イーロン・マスク氏のStarlinkに対抗する事業です。期限までに衛星を増やせるかが、サービス開始のかぎになります。",
+      "src": "Tesla North",
+      "url": "https://teslanorth.com/2027/01/01/spacex-amazon-leo-january-launch"
+    },
+    {
+      "co": "microsoft",
+      "headline": "Teamsの「コミュニティ」機能が終了へ",
+      "body": "Microsoftは、個人向けの無料版Teamsにある「コミュニティ」機能を終えると明らかにしました。趣味の仲間などが集まる場所を作れる機能で、人気チャットサービスDiscordの対抗役とされていました。代わりにグループチャットを使うよう案内しており、メッセージは引きつがれないため、必要なものは自分で保存する必要があります。元Microsoftの著名技術者は「技術は作っても、広めるための取り組みが足りない」と、新機能を育てきれない体質を指摘しました。",
+      "why": "無料の個人向けサービスでMicrosoftが苦戦していることを示す一例です。使っている人は、終了前に大事なメッセージの保存が必要です。",
+      "src": "Windows Latest",
+      "url": "https://www.windowslatest.com/2027/01/01/microsoft-really-struggles-on-the-last-mile-of-product-launches-says-an-ex-microsoft-distinguished-engineer-as-teams-discord-rival-joins-windows-phone/"
+    }
+  ],
+  "trend": {
+    "title": "今週の横串：新年とともに州のテック規制が一斉に施行",
+    "body": "1月1日、米国の各州で新しいテックの法律が動き出しました。ニューヨーク州のAI安全法はGoogleやMetaなどに事故報告を求め、アラバマ州では子どものアプリ利用を守る法律が施行されました。国の法律を待たず、州ごとにルールを作る流れが強まっており、大手はその対応に追われます。"
+  },
+  "calendar": [
+    {
+      "when": "1/8（金）朝",
+      "what": "Amazon Leoの衛星24基を打ち上げ予定（米国時間7日夕方）",
+      "co": "amazon"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ニューヨーク州のAI安全法で、AIが原因の重大な事故は何時間以内に州へ報告する必要がある？",
+      "choices": [
+        "12時間以内",
+        "72時間以内",
+        "1週間以内",
+        "30日以内"
+      ],
+      "answer": 1,
+      "exp": "記事によると、RAISE法では重大な事故を72時間以内に州へ報告する必要があります。命にかかわる危険が迫っているときは、さらに短い24時間以内の連絡が求められます。"
+    },
+    {
+      "q": "報道によると、Appleが2〜3月ごろに出す見通しの製品に含まれるのはどれ？",
+      "choices": [
+        "iPhone Air 2",
+        "iPad Pro",
+        "新しいiPad Air",
+        "iPhone 18"
+      ],
+      "answer": 3,
+      "exp": "2〜3月ごろの第1弾はiPhone 18や18e、入門向けiPad、MacBook Neo、MacBook Airと報じられています。iPhone Air 2やiPad Air、iPad Proは生産が遅れ、3月末か4月になる可能性があるとされます。"
+    },
+    {
+      "q": "Amazonの広告は1月1日から、どの時点で「表示1回」と数えるようになった？",
+      "choices": [
+        "広告が画面に映った時点",
+        "広告の読み込みが始まった時点",
+        "広告がクリックされた時点",
+        "商品が買われた時点"
+      ],
+      "answer": 0,
+      "exp": "これまでは読み込みが始まった時点で数えていましたが、1月1日からは実際に買い物客の画面に映った時点で数えます。そのため表示回数は平均で約63％減ると見込まれています。"
+    }
+  ]
+}
